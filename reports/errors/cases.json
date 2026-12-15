@@ -1,0 +1,299 @@
+{
+ "counts": {
+  "val": {
+   "false_positive": 14,
+   "localization": 9,
+   "missed": 9,
+   "severity": 4
+  },
+  "test": {
+   "false_positive": 13,
+   "missed": 12,
+   "localization": 9,
+   "severity": 7,
+   "fp_clean_image": 1
+  }
+ },
+ "cases": [
+  {
+   "split": "val",
+   "image_id": "img0002",
+   "source": "web_misc",
+   "type": "missed",
+   "detail": "пропущен corrosion",
+   "file": "val_img0002_missed.jpg",
+   "gt_classes": [
+    "Коррозия",
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "val",
+   "image_id": "img0005",
+   "source": "web_misc",
+   "type": "missed",
+   "detail": "пропущен corrosion",
+   "file": "val_img0005_missed.jpg",
+   "gt_classes": [
+    "Коррозия",
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "val",
+   "image_id": "img0016",
+   "source": "web_misc",
+   "type": "missed",
+   "detail": "пропущен foreign_object",
+   "file": "val_img0016_missed.jpg",
+   "gt_classes": [
+    "Посторонний предмет"
+   ]
+  },
+  {
+   "split": "val",
+   "image_id": "img0594",
+   "source": "web_misc",
+   "type": "false_positive",
+   "detail": "corrosion conf 0.86",
+   "file": "val_img0594_false_positive.jpg",
+   "gt_classes": [
+    "Коррозия",
+    "Трещина / повреждение поверхности"
+   ]
+  },
+  {
+   "split": "val",
+   "image_id": "img0417",
+   "source": "phone_img",
+   "type": "false_positive",
+   "detail": "corrosion conf 0.85",
+   "file": "val_img0417_false_positive.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "val",
+   "image_id": "img0002",
+   "source": "web_misc",
+   "type": "false_positive",
+   "detail": "corrosion conf 0.77",
+   "file": "val_img0002_false_positive.jpg",
+   "gt_classes": [
+    "Коррозия",
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "val",
+   "image_id": "img0002",
+   "source": "web_misc",
+   "type": "localization",
+   "detail": "лучший IoU 0.22 < 0.5",
+   "file": "val_img0002_localization.jpg",
+   "gt_classes": [
+    "Коррозия",
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "val",
+   "image_id": "img0348",
+   "source": "phone_img",
+   "type": "localization",
+   "detail": "лучший IoU 0.34 < 0.5",
+   "file": "val_img0348_localization.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "val",
+   "image_id": "img0382",
+   "source": "phone_img",
+   "type": "localization",
+   "detail": "лучший IoU 0.29 < 0.5",
+   "file": "val_img0382_localization.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "val",
+   "image_id": "img0346",
+   "source": "phone_img",
+   "type": "severity",
+   "detail": "критичность low -> medium",
+   "file": "val_img0346_severity.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "val",
+   "image_id": "img0514",
+   "source": "web_misc",
+   "type": "severity",
+   "detail": "критичность low -> medium",
+   "file": "val_img0514_severity.jpg",
+   "gt_classes": [
+    "Коррозия",
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "val",
+   "image_id": "img0519",
+   "source": "surface_crack",
+   "type": "severity",
+   "detail": "критичность low -> medium",
+   "file": "val_img0519_severity.jpg",
+   "gt_classes": [
+    "Трещина / повреждение поверхности",
+    "Трещина / повреждение поверхности"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0004",
+   "source": "web_misc",
+   "type": "missed",
+   "detail": "пропущен corrosion",
+   "file": "test_img0004_missed.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0028",
+   "source": "web_misc",
+   "type": "missed",
+   "detail": "пропущен corrosion",
+   "file": "test_img0028_missed.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0365",
+   "source": "phone_img",
+   "type": "missed",
+   "detail": "пропущен corrosion",
+   "file": "test_img0365_missed.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0589",
+   "source": "web_misc",
+   "type": "fp_clean_image",
+   "detail": "corrosion conf 0.28",
+   "file": "test_img0589_fp_clean_image.jpg",
+   "gt_classes": []
+  },
+  {
+   "split": "test",
+   "image_id": "img0613",
+   "source": "web_misc",
+   "type": "false_positive",
+   "detail": "corrosion conf 0.82",
+   "file": "test_img0613_false_positive.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0473",
+   "source": "phone_img",
+   "type": "false_positive",
+   "detail": "corrosion conf 0.75",
+   "file": "test_img0473_false_positive.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0612",
+   "source": "web_misc",
+   "type": "false_positive",
+   "detail": "corrosion conf 0.69",
+   "file": "test_img0612_false_positive.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0357",
+   "source": "phone_img",
+   "type": "localization",
+   "detail": "лучший IoU 0.37 < 0.5",
+   "file": "test_img0357_localization.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0473",
+   "source": "phone_img",
+   "type": "localization",
+   "detail": "лучший IoU 0.23 < 0.5",
+   "file": "test_img0473_localization.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0580",
+   "source": "surface_crack",
+   "type": "localization",
+   "detail": "лучший IoU 0.31 < 0.5",
+   "file": "test_img0580_localization.jpg",
+   "gt_classes": [
+    "Трещина / повреждение поверхности"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0345",
+   "source": "phone_img",
+   "type": "severity",
+   "detail": "критичность low -> medium",
+   "file": "test_img0345_severity.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0377",
+   "source": "phone_img",
+   "type": "severity",
+   "detail": "критичность low -> None",
+   "file": "test_img0377_severity.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  },
+  {
+   "split": "test",
+   "image_id": "img0381",
+   "source": "phone_img",
+   "type": "severity",
+   "detail": "критичность low -> medium",
+   "file": "test_img0381_severity.jpg",
+   "gt_classes": [
+    "Коррозия"
+   ]
+  }
+ ]
+}

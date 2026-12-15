@@ -1,0 +1,16 @@
+{
+  "high": {
+    "corrosion": 0.24,
+    "crack": 0.34,
+    "foreign_object": 0.24
+  },
+  "low": {
+    "corrosion": 0.07,
+    "crack": 0.34,
+    "foreign_object": 0.07
+  },
+  "severity": "classifier",
+  "imgsz": 640,
+  "weights": "detector_best.pt",
+  "tuned_on": "val"
+}

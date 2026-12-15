@@ -1,0 +1,15 @@
+# Python 3.11. Версии, на которых получены результаты в reports/.
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.4.208
+transformers==5.27.1
+opencv-python==5.0.0.93
+numpy==2.4.6
+pandas==3.1.1
+pillow==13.0.0
+pyyaml==6.0.3
+scipy==1.17.1
+matplotlib==3.11.2
+streamlit==1.68.0
+gdown==6.5.1
+pytest==9.2.0

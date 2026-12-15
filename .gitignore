@@ -1,0 +1,20 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+data/raw/
+data/yolo/
+data/eval_sets/
+runs/
+reports/logs/
+*.pt
+*.onnx
+# в репу идут только итоговые веса и кандидаты разметки
+artifacts/*
+!artifacts/weights/
+artifacts/weights/*
+!artifacts/weights/detector_best.pt
+!artifacts/weights/severity_effnet_b0.pt
+!artifacts/weights/severity_rules.json
+!artifacts/proposals.json

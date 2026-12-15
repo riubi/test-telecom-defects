@@ -1,0 +1,4 @@
+split,images,groups,img_corrosion,img_crack,img_foreign_object,img_clean,box_corrosion,box_crack,box_foreign_object
+train,260,174,120,22,10,108,138,23,10
+val,55,49,26,5,2,24,31,6,2
+test,55,44,26,5,2,23,32,5,2

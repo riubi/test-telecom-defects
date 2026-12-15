@@ -1,0 +1,50 @@
+# Матрица экспериментов детектора. Все запуски: seed=42, одинаковый split, предобучение COCO.
+common:
+  epochs: 60
+  patience: 30     # val всего 55 кадров: mAP на ранних эпохах шумный
+  batch: 16
+  imgsz: 640
+  seed: 42
+  deterministic: true
+  workers: 4
+  cos_lr: true
+  close_mosaic: 10
+  # 260 кадров train: с optimizer=auto (AdamW, lr0 около 0.0014) и размороженной сетью mAP на val падал
+  # после 1-й эпохи и не восстанавливался (reports/diag_training.md). Заморозка первых 10 слоёв
+  # backbone и lr0=0.0005 сохраняют предобученные признаки и дают стабильный рост.
+  optimizer: AdamW
+  lr0: 0.0005
+  freeze: 10
+
+# Встроенные аугментации Ultralytics отключены - базовая линия для оценки вклада аугментаций.
+no_aug: &no_aug
+  hsv_h: 0.0
+  hsv_s: 0.0
+  hsv_v: 0.0
+  degrees: 0.0
+  translate: 0.0
+  scale: 0.0
+  fliplr: 0.0
+  mosaic: 0.0
+  mixup: 0.0
+  erasing: 0.0
+  auto_augment: null
+
+# Аугментации только для train. Оттенок почти не меняем, чтобы не исказить цвет ржавчины.
+aug: &aug
+  hsv_h: 0.01
+  hsv_s: 0.3
+  hsv_v: 0.2       # яркость ±20%
+  degrees: 10.0    # поворот ±10°
+  translate: 0.1
+  scale: 0.15      # масштаб 0.85-1.15
+  fliplr: 0.5
+  mosaic: 1.0
+  mixup: 0.0
+  erasing: 0.0
+
+experiments:
+  E0_y11s_noaug: {model: yolo11s.pt, <<: *no_aug}
+  E1_y11s_aug:   {model: yolo11s.pt, <<: *aug}
+  E2_y11n_aug:   {model: yolo11n.pt, <<: *aug}
+  E3_y11m_aug:   {model: yolo11m.pt, <<: *aug, batch: 8}

@@ -1,0 +1,15 @@
+{
+  "frozen_at": "2026-12-13T01:13:26",
+  "note": "Модель, пороги и метод критичности выбраны на val до запуска evaluate test. 15.12 в experiments.yaml и split.yaml поправлены только комментарии, хеши этих двух файлов обновлены",
+  "chosen_detector": "E2_y11n_aug",
+  "sha256": {
+    "artifacts/weights/detector_best.pt": "bf5443d259f5c12df9e9080a6f628ee0925346b461b0d0c8a8b7a251f3674033",
+    "artifacts/weights/severity_effnet_b0.pt": "d7bc0233731c39bd67a0b40d35b184e8edf0c45e6d7d32c8fefab6b3c1bc3445",
+    "artifacts/weights/severity_rules.json": "5f22f0f2fe3f80e47471e239ef363c9a75345f2697241f80b7abf341e6f2a508",
+    "configs/thresholds.json": "50c300f644a09b542addc39a2cb03e1e5e7b0f02846e34f213836961f6b47599",
+    "configs/experiments.yaml": "2e49d6894ecdf1788aafab9937d2a53d2c694db026108938b56c887c5d342b78",
+    "configs/split.yaml": "65f7f1599b84870f83db97f7de9ae24c91beebb09c8082e0446296e5ba55ad6f",
+    "data/splits/SPLIT_SHA256": "3bb7e7aa096ecc043700b33eb4ae87669faf05a37fe27c139580a9fa6fe7a552",
+    "data/labels/annotations.json": "d2e4de847da7a5c9bf471fc909fabd24af7bf95e85ab1bfddf7d0af51007ca04"
+  }
+}

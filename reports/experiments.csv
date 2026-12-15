@@ -1,0 +1,5 @@
+experiment,model,imgsz,epochs_cfg,val_mAP50,val_mAP50_95,val_P,val_R,val_AP50_corrosion,val_AP50_crack,val_AP50_foreign_object,latency_ms,train_minutes,device,torch
+E1_y11s_aug,yolo11s.pt,640,60,0.4451,0.2145,0.7032,0.2706,0.5999,0.2403,0.495,46.7,27.1,mps/arm64,2.15.0
+E0_y11s_noaug,yolo11s.pt,640,60,0.4335,0.2439,0.3721,0.5036,0.5862,0.2194,0.495,46.3,19.8,mps/arm64,2.15.0
+E2_y11n_aug,yolo11n.pt,640,60,0.4919,0.228,0.6546,0.4032,0.5683,0.4125,0.495,18.1,15.8,mps/arm64,2.15.0
+E3_y11m_aug,yolo11m.pt,640,60,0.4815,0.3047,0.6414,0.4206,0.5691,0.3804,0.495,93.4,69.4,mps/arm64,2.15.0

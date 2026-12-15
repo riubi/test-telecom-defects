@@ -1,0 +1,6326 @@
+{
+ "img0000": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     255.0,
+     175.0,
+     435.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "000144_jpg.rf.e591eeb6e943ad6944331112eb49cb2b.jpg"
+ },
+ "img0001": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     250.0,
+     260.0,
+     415.0,
+     640.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "000145_jpg.rf.3e436676164487ed7ec43c3630d3d3f3.jpg"
+ },
+ "img0002": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     242.1,
+     203.4,
+     466.6,
+     380.4
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     130.0,
+     560.0,
+     210.0,
+     640.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "000150_jpg.rf.2f3cea18e294c4c9d3d139d4d3dffef9.jpg"
+ },
+ "img0003": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     212.7,
+     298.8,
+     541.3,
+     466.1
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "000152_jpg.rf.d367c9bfd4f48bae1ce1810bc78f3cab.jpg"
+ },
+ "img0004": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     70.5,
+     144.0,
+     633.6,
+     637.0
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "000187_jpg.rf.bb3bd7969f5b2fdd092566693a4d1af0.jpg"
+ },
+ "img0005": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     303.7,
+     312.7,
+     394.5,
+     397.9
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     170.0,
+     193.4,
+     269.4,
+     290.0
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "000236_jpg.rf.206dbb54921916eea54239295c8ca9be.jpg"
+ },
+ "img0006": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     120.0,
+     640.0,
+     640.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "000480_jpg.rf.0efc20b9659d78842911fe5b691cebfe.jpg"
+ },
+ "img0007": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     129.4,
+     4.5,
+     395.3,
+     636.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     395.0,
+     200.0,
+     640.0,
+     470.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "000541_jpg.rf.996be66d87c8769f220fab5818b0711b.jpg"
+ },
+ "img0008": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     163.2,
+     65.3,
+     526.5,
+     508.4
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "11_jpg.rf.a0ad6bbd3290f5eb0d49a996a97a044a.jpg"
+ },
+ "img0009": {
+  "status": "excluded",
+  "reason": "размыто, объект неясен",
+  "boxes": [],
+  "file": "11_png.rf.04ad9c031a83493f68bd0689a23dfd76.jpg"
+ },
+ "img0010": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     320.3,
+     2.0,
+     638.7,
+     638.6
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "12_jpg.rf.131f2c9a87cd901be8cc5133e1b9a444.jpg"
+ },
+ "img0011": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.1,
+     87.6,
+     638.3,
+     637.8
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "1803290888_jpg.rf.4ea066cf52d8ecbe9981d7d07d601296.jpg"
+ },
+ "img0012": {
+  "status": "excluded",
+  "reason": "отслоение краски, коррозия неочевидна",
+  "boxes": [],
+  "file": "1_jpg.rf.ffc589129e947aba634a9570a8f506cf.jpg"
+ },
+ "img0013": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "1_png.rf.958d329bb85ecc0e708dcc0c4698df8b.jpg"
+ },
+ "img0014": {
+  "status": "excluded",
+  "reason": "рассеянные бурые подтёки по поясам",
+  "boxes": [],
+  "file": "2_jpg.rf.89bb19e191d6a50bfc5e0b43b5d7605e.jpg"
+ },
+ "img0015": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "2_png.rf.5ae400c4b7f925a3721f3ee55e5f2d06.jpg"
+ },
+ "img0016": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     63.3,
+     111.6,
+     549.4,
+     525.0
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "note": "пакет / ткань, зацепившаяся за решётку",
+  "file": "3_jpg.rf.0b82f4f947bf418164352382eae72167.jpg"
+ },
+ "img0017": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "3_png.rf.7b72c3acf1c5a473be6898c7e917ff73.jpg"
+ },
+ "img0018": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "4_jpg.rf.c03223dda3e65bc117cb089718c9827c.jpg"
+ },
+ "img0019": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "5_jpeg_jpg.rf.98ebd7a666d99ddc61d4edbc463354d7.jpg"
+ },
+ "img0020": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "5_jpg.rf.40894ba72fd069fc7a7e544b63838ba7.jpg"
+ },
+ "img0021": {
+  "status": "excluded",
+  "reason": "размыто, объект неясен",
+  "boxes": [],
+  "file": "5_png.rf.8969c3fe479de1052e4bc0a508fc43eb.jpg"
+ },
+ "img0022": {
+  "status": "excluded",
+  "reason": "бурые подтёки, граница неясна",
+  "boxes": [],
+  "file": "6_jpg.rf.6d76f221abd0ccfd26b17232473d3788.jpg"
+ },
+ "img0023": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     23.0,
+     132.6,
+     438.5,
+     316.3
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "6_png.rf.ce4c75ca9ab10512f357ee840b81c761.jpg"
+ },
+ "img0024": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     105.7,
+     75.1,
+     507.1,
+     549.8
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "78b68e3833_jpg.rf.659c7d15c97a4f7d4d528a98efb9286c.jpg"
+ },
+ "img0025": {
+  "status": "excluded",
+  "reason": "рассеянные подтёки по поясу",
+  "boxes": [],
+  "file": "7_jpg.rf.9224f069444f3b7bcadf2f475bc99d92.jpg"
+ },
+ "img0026": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     213.1,
+     286.8,
+     468.2,
+     473.0
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "7_png.rf.499946138fb42ca48ba0dcb70993e623.jpg"
+ },
+ "img0027": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "8_jpg.rf.e7da132148de75d1da1866552676d73f.jpg"
+ },
+ "img0028": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     0.1,
+     638.8,
+     485.0
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "8_png.rf.51700e1c225a675045b5567024afec3f.jpg"
+ },
+ "img0029": {
+  "status": "excluded",
+  "reason": "размыто, объект неясен",
+  "boxes": [],
+  "file": "9_png.rf.4179eaedd26352b32700f571cc0eae97.jpg"
+ },
+ "img0030": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "BTS-Tower-Desa-Kaloloa_jpeg.rf.328f326c88fe6db24ad2daa43e0761b4.jpg"
+ },
+ "img0031": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "Cell-phone-tower_jpeg.rf.8a8349187e0425a33959c99d40fc22c4.jpg"
+ },
+ "img0032": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911150036_0008_Z_JPG_jpg.rf.e375b3f015bbb3b341eb837a616963e3.jpg"
+ },
+ "img0033": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911150051_0009_Z_JPG_jpg.rf.8724884689da0c88a017a9a2f0b97f71.jpg"
+ },
+ "img0034": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911150153_0013_Z_JPG_jpg.rf.aa6e8ed3dd26621ae507d4eaa188ba13.jpg"
+ },
+ "img0035": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911150339_0023_Z_JPG_jpg.rf.d31d005f9a9f66667c2fd8a0bae167f8.jpg"
+ },
+ "img0036": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911150354_0025_Z_JPG_jpg.rf.c04e137d405a91b4113b133c6af1413a.jpg"
+ },
+ "img0037": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911150404_0026_Z_JPG_jpg.rf.df4ae9ff87a44fe5572d46eea3dcfa9d.jpg"
+ },
+ "img0038": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911150456_0030_Z_JPG_jpg.rf.54eded0515166c78e1257fb5d0ca9d39.jpg"
+ },
+ "img0039": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911150703_0038_Z_JPG_jpg.rf.fbccf5c72a3da11151a11926f3bdece3.jpg"
+ },
+ "img0040": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911150713_0039_Z_JPG_jpg.rf.c0c7662278776a6d62d45115b710d0d2.jpg"
+ },
+ "img0041": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911150737_0042_Z_JPG_jpg.rf.b37e1e5a426d0548d6786a4b5dd5ce8d.jpg"
+ },
+ "img0042": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911150746_0043_Z_JPG_jpg.rf.89ae69d6cb3a5f34747d8480cca1dac9.jpg"
+ },
+ "img0043": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911151413_0075_Z_JPG_jpg.rf.4187a251c705152ba513f154027d0c3c.jpg"
+ },
+ "img0044": {
+  "status": "excluded",
+  "reason": "рассеянные ржавые подтёки по стойкам",
+  "boxes": [],
+  "file": "DJI_20210911151422_0076_Z_JPG_jpg.rf.cffa4756e0bc4200b472f17f06fce658.jpg"
+ },
+ "img0045": {
+  "status": "excluded",
+  "reason": "рассеянные ржавые подтёки по стойкам",
+  "boxes": [],
+  "file": "DJI_20210911151426_0077_Z_JPG_jpg.rf.ac46de2dc103f75e7444579b0402ea8e.jpg"
+ },
+ "img0046": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911151550_0083_Z_JPG_jpg.rf.210cb7108076a99ab27406ac6d32d27f.jpg"
+ },
+ "img0047": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911151635_0087_Z_JPG_jpg.rf.570fd18d07ca16f9cdb4479dc2b41636.jpg"
+ },
+ "img0048": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911151902_0092_Z_JPG_jpg.rf.a9961051cf5bf23197c4ce0820d4290a.jpg"
+ },
+ "img0049": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     171.1,
+     326.9,
+     248.1,
+     596.6
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911151913_0093_Z_JPG_jpg.rf.afa7321ef6c5d17a5b318416937f6c2a.jpg"
+ },
+ "img0050": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911151920_0094_Z_JPG_jpg.rf.4b4c1b0d97ccb7b3caa959f8e5b66655.jpg"
+ },
+ "img0051": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911151928_0095_Z_JPG_jpg.rf.2ea539275f7bf84e8100ddb3d377f448.jpg"
+ },
+ "img0052": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911151936_0096_Z_JPG_jpg.rf.a6bc0bce9fa30c54dfe815a0efb24429.jpg"
+ },
+ "img0053": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911151951_0098_Z_JPG_jpg.rf.f07ab38e5444e661d96108298c8b6156.jpg"
+ },
+ "img0054": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152007_0099_Z_JPG_jpg.rf.2c3768571bb59ec4f60bf8f5ed8f5f1d.jpg"
+ },
+ "img0055": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152025_0100_Z_JPG_jpg.rf.2ad7d7f0ac1f736502a025e8f729fb94.jpg"
+ },
+ "img0056": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     160.0,
+     46.0,
+     412.0,
+     625.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "note": "птичье гнездо / солома на узле",
+  "file": "DJI_20210911152107_0103_Z_JPG_jpg.rf.c249a2f9ad71c8230120cc4a21d6bc68.jpg"
+ },
+ "img0057": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152206_0107_Z_JPG_jpg.rf.72be2b1da0711113aa68684e7e501bec.jpg"
+ },
+ "img0058": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.7,
+     234.1,
+     499.8,
+     355.9
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911152228_0109_Z_JPG_jpg.rf.95db0e4bea738544d0d767ac82b4c62b.jpg"
+ },
+ "img0059": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152237_0110_Z_JPG_jpg.rf.624d0d200155ea799e75d61045274988.jpg"
+ },
+ "img0060": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152244_0111_Z_JPG_jpg.rf.feb3693d134f2d55bb677db7f030c1a7.jpg"
+ },
+ "img0061": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     307.3,
+     298.3,
+     471.9,
+     406.6
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911152252_0112_Z_JPG_jpg.rf.a89c2628a061b82c2db756a7cb7ab7fc.jpg"
+ },
+ "img0062": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152312_0115_Z_JPG_jpg.rf.4ed5c7444e9c6359541147967ae2abf3.jpg"
+ },
+ "img0063": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152320_0116_Z_JPG_jpg.rf.7eb493c6d6ec45a958c9755348f1adad.jpg"
+ },
+ "img0064": {
+  "status": "excluded",
+  "reason": "рассеянные ржавые подтёки на раскосе",
+  "boxes": [],
+  "file": "DJI_20210911152336_0118_Z_JPG_jpg.rf.7a24b7477736c91d18bd82f3c6478198.jpg"
+ },
+ "img0065": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152353_0120_Z_JPG_jpg.rf.8f5a871841d3c8e2000fc1b3691395ba.jpg"
+ },
+ "img0066": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     297.0,
+     183.0,
+     457.0,
+     457.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "note": "ржавчина вокруг болта на пересечении",
+  "file": "DJI_20210911152400_0121_Z_JPG_jpg.rf.660381185b8eeb2684cf0d8456760275.jpg"
+ },
+ "img0067": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152644_0127_Z_JPG_jpg.rf.fd72edfc91e7827a12b8b1ceab823151.jpg"
+ },
+ "img0068": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152736_0131_Z_JPG_jpg.rf.ace99557ff82720aec197b3fb1e3d0e4.jpg"
+ },
+ "img0069": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     460.8,
+     180.6,
+     568.3,
+     390.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911152759_0133_Z_JPG_jpg.rf.9d23b5e99609630bd2e5d08548c20b69.jpg"
+ },
+ "img0070": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152810_0134_Z_JPG_jpg.rf.f9f9bb0504584541f123a076074157ec.jpg"
+ },
+ "img0071": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152819_0135_Z_JPG_jpg.rf.108fcc4b2ba7d6cfc11e19df8f0354db.jpg"
+ },
+ "img0072": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152859_0136_Z_JPG_jpg.rf.cd3f81577b9e7ab9aa162c7d02163f48.jpg"
+ },
+ "img0073": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152928_0138_Z_JPG_jpg.rf.360ce316c3c17e3d885cc3cc49872082.jpg"
+ },
+ "img0074": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911152937_0139_Z_JPG_jpg.rf.7c709d49da6840949ef78b92c7f9500c.jpg"
+ },
+ "img0075": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911153058_0145_Z_JPG_jpg.rf.9dba8ce8480f86e331350c1b3f544478.jpg"
+ },
+ "img0076": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911153127_0147_Z_JPG_jpg.rf.ebc033296ad1946b78673181cb7e9795.jpg"
+ },
+ "img0077": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     239.9,
+     248.3,
+     305.3,
+     504.7
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911153137_0148_Z_JPG_jpg.rf.449fd773e29a1849572f069411f3e250.jpg"
+ },
+ "img0078": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911153151_0149_Z_JPG_jpg.rf.28111c5ff907f3e6c8d0aaa518d69b09.jpg"
+ },
+ "img0079": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911153241_0152_Z_JPG_jpg.rf.1ba1dc8a79c7ae0d9634bd98de30428f.jpg"
+ },
+ "img0080": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911153330_0157_Z_JPG_jpg.rf.90cfcf31657f59fdad00be0de7c973b6.jpg"
+ },
+ "img0081": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911153619_0158_Z_JPG_jpg.rf.93c6c1bd4abea3ef58699b340888db67.jpg"
+ },
+ "img0082": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911153658_0160_Z_JPG_jpg.rf.4bf1b876d04f0b2186e862504c69506a.jpg"
+ },
+ "img0083": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911153718_0162_Z_JPG_jpg.rf.ab3968c939b4138328c1bc4042f67ef5.jpg"
+ },
+ "img0084": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     248.2,
+     61.0,
+     382.7,
+     558.2
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911153809_0167_Z_JPG_jpg.rf.9186101a3d4de75ddd1d2c5c997dbd24.jpg"
+ },
+ "img0085": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911153935_0173_Z_JPG_jpg.rf.f9df8d3da539b37546d86cbc759f3bfe.jpg"
+ },
+ "img0086": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911153949_0174_Z_JPG_jpg.rf.b4ab333653161a669e6cc39c54b0aa72.jpg"
+ },
+ "img0087": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     246.3,
+     102.6,
+     364.5,
+     627.1
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911154001_0175_Z_JPG_jpg.rf.68b8cfa0381e62ff0969101cb7511ba1.jpg"
+ },
+ "img0088": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     319.9,
+     98.5,
+     476.5,
+     622.0
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911154005_0176_Z_JPG_jpg.rf.3d64ee0523b7f9c4fbb9cb36facb55e4.jpg"
+ },
+ "img0089": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     155.8,
+     5.4,
+     398.4,
+     294.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911154013_0177_Z_JPG_jpg.rf.0b6ece657a9119159f9fd21c4c4fc122.jpg"
+ },
+ "img0090": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911154027_0178_Z_JPG_jpg.rf.d771426647336427d9bcef72a8ab6858.jpg"
+ },
+ "img0091": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911154120_0182_Z_JPG_jpg.rf.4027895b571e1b866149af49ca5aa640.jpg"
+ },
+ "img0092": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911154210_0185_Z_JPG_jpg.rf.9a750b39c90d3a7b431a26c25631d7d5.jpg"
+ },
+ "img0093": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911154250_0186_Z_JPG_jpg.rf.8a1799f6476d1cd5ef28072748d44357.jpg"
+ },
+ "img0094": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911154458_0196_Z_JPG_jpg.rf.28feb41ab5a509f1d25a31937e02a530.jpg"
+ },
+ "img0095": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911154604_0201_Z_JPG_jpg.rf.cb77ea67b4637c18f04938e9107f9874.jpg"
+ },
+ "img0096": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911154614_0203_Z_JPG_jpg.rf.06e08a00e67e25dc998606aa2bbef376.jpg"
+ },
+ "img0097": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911154856_0208_Z_JPG_jpg.rf.b6277b317c3e6e078b170bb650685a47.jpg"
+ },
+ "img0098": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     191.4,
+     78.7,
+     522.5,
+     318.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911154906_0209_Z_JPG_jpg.rf.7d1884e01f17949a0c24c9bc10a4f73c.jpg"
+ },
+ "img0099": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     214.4,
+     187.1,
+     545.6,
+     495.7
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911154920_0210_Z_JPG_jpg.rf.66df76c05c8d6472f2e52d4469a74479.jpg"
+ },
+ "img0100": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911154927_0211_Z_JPG_jpg.rf.5219e70eced959b26dca371bb33cd5ee.jpg"
+ },
+ "img0101": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911154934_0212_Z_JPG_jpg.rf.a3a9f4e852dfbd8afe630718f6175979.jpg"
+ },
+ "img0102": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911154949_0214_Z_JPG_jpg.rf.97bf3bf6915093d7ff11d363a5e549f5.jpg"
+ },
+ "img0103": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155000_0215_Z_JPG_jpg.rf.b1d239f24d216d85c3883c388c917f41.jpg"
+ },
+ "img0104": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155008_0216_Z_JPG_jpg.rf.59ac1a66ebc0b833afbb1fdd2996e402.jpg"
+ },
+ "img0105": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155026_0218_Z_JPG_jpg.rf.b2816a92444055b4a262816eae0dfdb1.jpg"
+ },
+ "img0106": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155125_0224_Z_JPG_jpg.rf.82d02e396458f9b495a795c38d8851bd.jpg"
+ },
+ "img0107": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155135_0225_Z_JPG_jpg.rf.7b267055f47467947c2ae678640e4e0e.jpg"
+ },
+ "img0108": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155142_0226_Z_JPG_jpg.rf.2fcfa1ea0dcc8def11000179171c528d.jpg"
+ },
+ "img0109": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155229_0231_Z_JPG_jpg.rf.e38f8a53eb5a784a6d8b677fd1d36549.jpg"
+ },
+ "img0110": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155251_0234_Z_JPG_jpg.rf.73f0f29f447ab8aa4bc3e4d4a1542996.jpg"
+ },
+ "img0111": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     320.1,
+     195.0,
+     384.6,
+     396.1
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "DJI_20210911155304_0235_Z_JPG_jpg.rf.57e0536dec39ba1a5042660809bb70b1.jpg"
+ },
+ "img0112": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155354_0239_Z_JPG_jpg.rf.13c75d665205fecb0dc0455303da04af.jpg"
+ },
+ "img0113": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155404_0240_Z_JPG_jpg.rf.516944bc09ff48c0551a58d310f8bc06.jpg"
+ },
+ "img0114": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155517_0247_Z_JPG_jpg.rf.0a00cca07b4596bb8705a05c89af7eb4.jpg"
+ },
+ "img0115": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155535_0249_Z_JPG_jpg.rf.08a42ddc415cff15d85f89d0064c376f.jpg"
+ },
+ "img0116": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155552_0251_Z_JPG_jpg.rf.06594fa8093d0e1fbbe8812eb38abb76.jpg"
+ },
+ "img0117": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155600_0252_Z_JPG_jpg.rf.4da9bde206651711409093917df2869a.jpg"
+ },
+ "img0118": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155603_0253_Z_JPG_jpg.rf.32d5119014802af82d251dea90f39dd5.jpg"
+ },
+ "img0119": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155623_0254_Z_JPG_jpg.rf.4d0792e822ed2b556a235b7b36fb5d1b.jpg"
+ },
+ "img0120": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155646_0256_Z_JPG_jpg.rf.fe43c8621b71a50b3542b6e32c9ff6ef.jpg"
+ },
+ "img0121": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210911155703_0258_Z_JPG_jpg.rf.e278a1e030bc4b6ff46c9e0aaffc587f.jpg"
+ },
+ "img0122": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132405_0001_Z_JPG_jpg.rf.dd8fdbbd7ee20801d33796a23a553304.jpg"
+ },
+ "img0123": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132547_0002_Z_JPG_jpg.rf.38f3c7c6242c37026091d10fd9060ed9.jpg"
+ },
+ "img0124": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132550_0003_Z_JPG_jpg.rf.f0b90af51c0f280b64a9355dc3da57ce.jpg"
+ },
+ "img0125": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132601_0004_Z_JPG_jpg.rf.dd1a34d3687ba56ee3563a32ae599a93.jpg"
+ },
+ "img0126": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132612_0005_Z_JPG_jpg.rf.c171b9fc591e7552c6d7ce90b34d2bfe.jpg"
+ },
+ "img0127": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132633_0006_Z_JPG_jpg.rf.6319eb24e5f5010bb989589f0ab89b9a.jpg"
+ },
+ "img0128": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132657_0008_Z_JPG_jpg.rf.0fd57f95fef9522f773693f2a72ffcd7.jpg"
+ },
+ "img0129": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132754_0010_Z_JPG_jpg.rf.a32701ae2006664e89f043591a20f929.jpg"
+ },
+ "img0130": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132805_0011_Z_JPG_jpg.rf.68c4cb3ea6cca741ea7e4858a18dddd2.jpg"
+ },
+ "img0131": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132836_0013_Z_JPG_jpg.rf.e84b9d27d7ed03df726a5b06ddea04a5.jpg"
+ },
+ "img0132": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132845_0014_Z_JPG_jpg.rf.fc06426e4287a9b995ae7873422f03ff.jpg"
+ },
+ "img0133": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132906_0016_Z_JPG_jpg.rf.b91f8a873b19e9f8d9b8c464ce4a41a6.jpg"
+ },
+ "img0134": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132916_0017_Z_JPG_jpg.rf.05ff7c464e8e9a487f1259dc348797f0.jpg"
+ },
+ "img0135": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132928_0018_Z_JPG_jpg.rf.3a91afbb2a5eb730b2fca189f6e73ace.jpg"
+ },
+ "img0136": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132939_0019_Z_JPG_jpg.rf.22668877c8c6395339c8c91239ffb441.jpg"
+ },
+ "img0137": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915132950_0020_Z_JPG_jpg.rf.bebb89e2d0a4224114217038b8a131ed.jpg"
+ },
+ "img0138": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133001_0021_Z_JPG_jpg.rf.7f0c522ebe3afcdc84147c3eceefaa5b.jpg"
+ },
+ "img0139": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133009_0022_Z_JPG_jpg.rf.468e90d56df7c5546130185f98088bdd.jpg"
+ },
+ "img0140": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133023_0024_Z_JPG_jpg.rf.d5d560586802f4f15da2934c05c35a65.jpg"
+ },
+ "img0141": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133032_0025_Z_JPG_jpg.rf.5d724f38a123c9712baef96cbd5fa9fa.jpg"
+ },
+ "img0142": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133050_0027_Z_JPG_jpg.rf.ef583a555c21041f25c65cb565d774bd.jpg"
+ },
+ "img0143": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133119_0030_Z_JPG_jpg.rf.ad68a4015484ce0ec35f88230a182c7c.jpg"
+ },
+ "img0144": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133134_0031_Z_JPG_jpg.rf.018978fc545493bad646126b689dc536.jpg"
+ },
+ "img0145": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133142_0032_Z_JPG_jpg.rf.e35077cd6b6bd2ae3293f5e7174904b7.jpg"
+ },
+ "img0146": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133148_0033_Z_JPG_jpg.rf.3e9fae1891dc8a3544c38a4f7a35cdde.jpg"
+ },
+ "img0147": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133155_0034_Z_JPG_jpg.rf.1e94f3fabe398d613637974a58336dc5.jpg"
+ },
+ "img0148": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133203_0035_Z_JPG_jpg.rf.48941c450aa17871ac917cd629d8bd50.jpg"
+ },
+ "img0149": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133214_0036_Z_JPG_jpg.rf.036a8c66ed1a456c00cc1ae4f0754816.jpg"
+ },
+ "img0150": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133240_0037_Z_JPG_jpg.rf.ce69083bf4d2adca914a1353330e22c3.jpg"
+ },
+ "img0151": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133246_0038_Z_JPG_jpg.rf.dae29f3b312dcf2e2feced3ac108b14a.jpg"
+ },
+ "img0152": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133258_0039_Z_JPG_jpg.rf.9fb63e623283adab4f2ead50927c7fe4.jpg"
+ },
+ "img0153": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133337_0041_Z_JPG_jpg.rf.e1617207024799d73074a59158b9abe7.jpg"
+ },
+ "img0154": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133424_0044_Z_JPG_jpg.rf.eab62b876252e91003c345ec1738acd5.jpg"
+ },
+ "img0155": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133439_0045_Z_JPG_jpg.rf.66bde2fde0984470a2092e3d862bd276.jpg"
+ },
+ "img0156": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133448_0046_Z_JPG_jpg.rf.6085cf791afb6d9840586c8be4342e0e.jpg"
+ },
+ "img0157": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133457_0047_Z_JPG_jpg.rf.65f2c62b215238ff6d8146d896a272ee.jpg"
+ },
+ "img0158": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133523_0049_Z_JPG_jpg.rf.58b1cb98f53cc9ca520de73e538133fa.jpg"
+ },
+ "img0159": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133534_0050_Z_JPG_jpg.rf.3e6cc3610ca97ecc2a4c5b2973468656.jpg"
+ },
+ "img0160": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133548_0052_Z_JPG_jpg.rf.ee7fc0ecf4ae1213de56f39cede49cef.jpg"
+ },
+ "img0161": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133618_0055_Z_JPG_jpg.rf.89c2810027a71b2500b215bb19771d04.jpg"
+ },
+ "img0162": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133633_0057_Z_JPG_jpg.rf.267eb7b64af8aff728479173cc7f15db.jpg"
+ },
+ "img0163": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133657_0059_Z_JPG_jpg.rf.a88a878423358c203d3f6278821c9778.jpg"
+ },
+ "img0164": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133751_0060_Z_JPG_jpg.rf.853df7a2398e40ee467e59f678699011.jpg"
+ },
+ "img0165": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133801_0061_Z_JPG_jpg.rf.dafb89c1d86554542d558a46f4c598d7.jpg"
+ },
+ "img0166": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133809_0062_Z_JPG_jpg.rf.591806e71733ded142e5d669666a9f44.jpg"
+ },
+ "img0167": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133818_0063_Z_JPG_jpg.rf.7a630416beab1d2f64cc209fb9dbb70d.jpg"
+ },
+ "img0168": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133831_0064_Z_JPG_jpg.rf.348eb96ed26d14cd3e372661fc52a4d6.jpg"
+ },
+ "img0169": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133844_0065_Z_JPG_jpg.rf.4a87420cbcc3c0b9d2051d82e1dd0a2d.jpg"
+ },
+ "img0170": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133903_0066_Z_JPG_jpg.rf.b5ce4b1837980a42296bb615d3006180.jpg"
+ },
+ "img0171": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133913_0067_Z_JPG_jpg.rf.e070d7b63464492eed074475bb8292e2.jpg"
+ },
+ "img0172": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133932_0068_Z_JPG_jpg.rf.95649cd69837c68af4dd67e17e9acbf9.jpg"
+ },
+ "img0173": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915133956_0070_Z_JPG_jpg.rf.948a32107c8f8917b1c4228df00d8fbf.jpg"
+ },
+ "img0174": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134014_0072_Z_JPG_jpg.rf.3013c6e6039503e6a3d5ebeeb3dc9e12.jpg"
+ },
+ "img0175": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134034_0073_Z_JPG_jpg.rf.7757d073186cf0c9f3877ec035a06b04.jpg"
+ },
+ "img0176": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134041_0074_Z_JPG_jpg.rf.0cb612de5dcfe7d227cd21e5b5095b2b.jpg"
+ },
+ "img0177": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134049_0075_Z_JPG_jpg.rf.1413b345015397ef75ab4b3afd83aebe.jpg"
+ },
+ "img0178": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134058_0076_Z_JPG_jpg.rf.d1263f8b88aaf748db378028fedc1720.jpg"
+ },
+ "img0179": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134110_0077_Z_JPG_jpg.rf.5db42f063932325dad324ce77c3f9136.jpg"
+ },
+ "img0180": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134126_0078_Z_JPG_jpg.rf.a0d8ba9be56b382d00646ce915283c81.jpg"
+ },
+ "img0181": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134136_0079_Z_JPG_jpg.rf.89d075244ba418aae28737b4da91eb63.jpg"
+ },
+ "img0182": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134144_0080_Z_JPG_jpg.rf.39606677c84264850a30ce829a91aa0f.jpg"
+ },
+ "img0183": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134156_0081_Z_JPG_jpg.rf.264dbfdc06c35b5cb19d846dec027577.jpg"
+ },
+ "img0184": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134226_0084_Z_JPG_jpg.rf.8c3544b23f92ec7f17ab1a3dbf2f64e1.jpg"
+ },
+ "img0185": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134236_0085_Z_JPG_jpg.rf.832bb52447b81f355663df22093dfd30.jpg"
+ },
+ "img0186": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134251_0087_Z_JPG_jpg.rf.ca535fb96a8fba8d4cc3f3306e2b36e9.jpg"
+ },
+ "img0187": {
+  "status": "excluded",
+  "reason": "сессия g0024: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915134258_0088_Z_JPG_jpg.rf.9cadd38f919b43e22dcd41bec3278117.jpg"
+ },
+ "img0188": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915135803_0007_Z_JPG_jpg.rf.91d03a553969fe2bcf75e8a65d779af5.jpg"
+ },
+ "img0189": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140037_0021_Z_JPG_jpg.rf.f0920428d98fb4aaebbb4033f637c022.jpg"
+ },
+ "img0190": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140230_0030_Z_JPG_jpg.rf.d7f14790f5d38b4cf3317dd8bd550e28.jpg"
+ },
+ "img0191": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140250_0032_Z_JPG_jpg.rf.80fc0b56bece07f3cdee63e24aef8e91.jpg"
+ },
+ "img0192": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140301_0033_Z_JPG_jpg.rf.9b01a7c689a2452f506f9fec1f52c62a.jpg"
+ },
+ "img0193": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140308_0034_Z_JPG_jpg.rf.753697ab7a4e54df620848a1d07abb2b.jpg"
+ },
+ "img0194": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140316_0035_Z_JPG_jpg.rf.473fa6442d56d99d1b3cb4358c458b06.jpg"
+ },
+ "img0195": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140332_0037_Z_JPG_jpg.rf.beec10ecd821e54b23baf4db9060686f.jpg"
+ },
+ "img0196": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140354_0039_Z_JPG_jpg.rf.a04ca6f158db8f56c0fdef312ab7060c.jpg"
+ },
+ "img0197": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140815_0041_Z_JPG_jpg.rf.3be8285a6ea7644c46f7553755850162.jpg"
+ },
+ "img0198": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140825_0042_Z_JPG_jpg.rf.aa3f85797fff540e584bea34bca12000.jpg"
+ },
+ "img0199": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140845_0044_Z_JPG_jpg.rf.ee6076c803c465aea44387173c1db291.jpg"
+ },
+ "img0200": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140902_0045_Z_JPG_jpg.rf.260143e9156ea281451fbb8dca3f1725.jpg"
+ },
+ "img0201": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140920_0047_Z_JPG_jpg.rf.0bf1f344ee94d9498502571d8efbe60e.jpg"
+ },
+ "img0202": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915140949_0050_Z_JPG_jpg.rf.84539131cf966591e6a45d720052a833.jpg"
+ },
+ "img0203": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141013_0052_Z_JPG_jpg.rf.dde37155fdc2ec5667630d33ead563e1.jpg"
+ },
+ "img0204": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141021_0053_Z_JPG_jpg.rf.6387aae58636ba89c3d96a299d29df2c.jpg"
+ },
+ "img0205": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141040_0055_Z_JPG_jpg.rf.1b6e323c7adf36d11ff9b74ac32cec8b.jpg"
+ },
+ "img0206": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141047_0056_Z_JPG_jpg.rf.8deb3ec11039b28743ec895665070360.jpg"
+ },
+ "img0207": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141133_0062_Z_JPG_jpg.rf.aa89deb9955bd10ee8590c066436488e.jpg"
+ },
+ "img0208": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141202_0064_Z_JPG_jpg.rf.9a0c92be06dd4410df1c611b6fc03f02.jpg"
+ },
+ "img0209": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141213_0065_Z_JPG_jpg.rf.63b02532a9f7b33b80b3c2a47f87bdea.jpg"
+ },
+ "img0210": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141228_0067_Z_JPG_jpg.rf.7371a5b66ec7f4e2051030c99313afda.jpg"
+ },
+ "img0211": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141236_0068_Z_JPG_jpg.rf.e1aac2ca42bfc304f184e505c19dc169.jpg"
+ },
+ "img0212": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141244_0069_Z_JPG_jpg.rf.1339e43769dd2bcf0c515cb3d5f66fc1.jpg"
+ },
+ "img0213": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141304_0071_Z_JPG_jpg.rf.6b1b3d57326a2d0652a1d104e06620c2.jpg"
+ },
+ "img0214": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141314_0072_Z_JPG_jpg.rf.a3b6a865aecb2013a9fdf6af7877c648.jpg"
+ },
+ "img0215": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141319_0073_Z_JPG_jpg.rf.9550460022a00451ca5c731f9b50d436.jpg"
+ },
+ "img0216": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141339_0075_Z_JPG_jpg.rf.15a511a76d23066c28e67822d37b0998.jpg"
+ },
+ "img0217": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141349_0077_Z_JPG_jpg.rf.9f6974a75b393b59d1f73d7ddcffe01c.jpg"
+ },
+ "img0218": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141759_0090_Z_JPG_jpg.rf.58f63d8216eca746fd26e26f2c4a1b77.jpg"
+ },
+ "img0219": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141809_0091_Z_JPG_jpg.rf.56417d1710cfbcd9e1ca24389303409e.jpg"
+ },
+ "img0220": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915141957_0101_Z_JPG_jpg.rf.15b14b895253e902ccd06b8b2518ac21.jpg"
+ },
+ "img0221": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915142040_0105_Z_JPG_jpg.rf.329cbdef1390022d948144550202cbc7.jpg"
+ },
+ "img0222": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915142059_0107_Z_JPG_jpg.rf.603c0abd7b99c4d098104fb8f86fce8c.jpg"
+ },
+ "img0223": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915142228_0115_Z_JPG_jpg.rf.7179ea95add70982079d7c2a56014752.jpg"
+ },
+ "img0224": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915142333_0120_Z_JPG_jpg.rf.c9286f9289570d5233312e6f0da8ba2b.jpg"
+ },
+ "img0225": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915142346_0121_Z_JPG_jpg.rf.cd69f6fa876f004bcf666e05e9d655eb.jpg"
+ },
+ "img0226": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915142428_0126_Z_JPG_jpg.rf.eed9caae7bcaeb73774675a1d264eeed.jpg"
+ },
+ "img0227": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915142516_0132_Z_JPG_jpg.rf.aac05d9362f8760d6b7ec5acb14811dd.jpg"
+ },
+ "img0228": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915142751_0151_Z_JPG_jpg.rf.4c66a3418b0f769a42e0e7ca64318e6d.jpg"
+ },
+ "img0229": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915142800_0152_Z_JPG_jpg.rf.add27d87ab0cedfae99b042dbee50449.jpg"
+ },
+ "img0230": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915142817_0154_Z_JPG_jpg.rf.c229f7e62c642f6b5440b9863c647329.jpg"
+ },
+ "img0231": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915143355_0189_Z_JPG_jpg.rf.ec49c82b2c8e93a5670c95929ee4f09e.jpg"
+ },
+ "img0232": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915143705_0197_Z_JPG_jpg.rf.3516df7d9848a7f4f39d5be0e53f9163.jpg"
+ },
+ "img0233": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915144034_0217_Z_JPG_jpg.rf.89aadc562a98f05523dee23b0bf1082a.jpg"
+ },
+ "img0234": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915144046_0218_Z_JPG_jpg.rf.8012bd87499cb4c32b91a3be5618517b.jpg"
+ },
+ "img0235": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915144152_0226_Z_JPG_jpg.rf.806e531202b698afb261161051b288fd.jpg"
+ },
+ "img0236": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915144214_0228_Z_JPG_jpg.rf.08c637b00178f8c038724f16460ba7df.jpg"
+ },
+ "img0237": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915144231_0229_Z_JPG_jpg.rf.29d9705856b7067e04735375044ffb8f.jpg"
+ },
+ "img0238": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915144931_0003_Z_JPG_jpg.rf.050578c1407af23c3525a53a2b972f28.jpg"
+ },
+ "img0239": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915144942_0004_Z_JPG_jpg.rf.934b5482ee0bd57bfd59b9f4a72f1335.jpg"
+ },
+ "img0240": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145005_0006_Z_JPG_jpg.rf.53ee9801203c20fec80209bc3451549e.jpg"
+ },
+ "img0241": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145043_0011_Z_JPG_jpg.rf.7605187dd4bc0eaf20c80b191db17c59.jpg"
+ },
+ "img0242": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145049_0012_Z_JPG_jpg.rf.302360f0073c2de444e50941fabd8c12.jpg"
+ },
+ "img0243": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145105_0014_Z_JPG_jpg.rf.02f0bae383d30f1a7ebbb3c51216058b.jpg"
+ },
+ "img0244": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145111_0015_Z_JPG_jpg.rf.8e28b6241d7903c72bc73a1cc46db5f3.jpg"
+ },
+ "img0245": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145117_0016_Z_JPG_jpg.rf.b5488ddc58849304f8c1dd5ad92f19f4.jpg"
+ },
+ "img0246": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145131_0018_Z_JPG_jpg.rf.fe2db31bda965963a6771d3b6c7de805.jpg"
+ },
+ "img0247": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145258_0030_Z_JPG_jpg.rf.5285eca5066e3b7d09acf1a379590cdf.jpg"
+ },
+ "img0248": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145315_0032_Z_JPG_jpg.rf.6fbd52c8e16a10257e15104ca1461a73.jpg"
+ },
+ "img0249": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145329_0034_Z_JPG_jpg.rf.8950f1e6297c27bc70355dec30c04481.jpg"
+ },
+ "img0250": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145335_0035_Z_JPG_jpg.rf.f0d59864b865b46937b19c8304e05d20.jpg"
+ },
+ "img0251": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145357_0038_Z_JPG_jpg.rf.34ac5267474ee9b72b18ecae936fb529.jpg"
+ },
+ "img0252": {
+  "status": "excluded",
+  "reason": "сессия g0025: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210915145407_0039_Z_JPG_jpg.rf.ae753a459f0a776720ad53e929c11c21.jpg"
+ },
+ "img0253": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210924133900_0004_SUPR_JPG_jpg.rf.11368b3e765dca58ee1f3c4aa3f60f36.jpg"
+ },
+ "img0254": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20210924134444_0005_SUPR_JPG_jpg.rf.03c19c9336a6c6a4b04d70ffecd10def.jpg"
+ },
+ "img0255": {
+  "status": "excluded",
+  "reason": "пятна ржавчины у болтов, рассеянные",
+  "boxes": [],
+  "file": "DJI_20210924134956_0005_SUPR_JPG_jpg.rf.af2166f9ccf656d59a0cbdef86010c6f.jpg"
+ },
+ "img0256": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142450_0002_SUPR_JPG_jpg.rf.281d44286ded5818ddc811799a8f48ea.jpg"
+ },
+ "img0257": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142505_0009_SUPR_JPG_jpg.rf.32b0eda7606758b856e8e939277f822a.jpg"
+ },
+ "img0258": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142515_0014_SUPR_JPG_jpg.rf.17776f76f227f50a1cd1902c650e03ba.jpg"
+ },
+ "img0259": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142522_0017_SUPR_JPG_jpg.rf.7d69b11e4b17dcc65c7143c3e9c538d6.jpg"
+ },
+ "img0260": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142702_0003_SUPR_JPG_jpg.rf.2954ccd96b5debd03e514abf86b3fe2e.jpg"
+ },
+ "img0261": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142706_0005_SUPR_JPG_jpg.rf.13970da31023c0531390d55abcec8ba7.jpg"
+ },
+ "img0262": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142709_0006_SUPR_JPG_jpg.rf.5a4872ef029a8a133031ff82b76ee3df.jpg"
+ },
+ "img0263": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142713_0008_SUPR_JPG_jpg.rf.6e5d43a315814dc636b09cc367f57f48.jpg"
+ },
+ "img0264": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142715_0009_SUPR_JPG_jpg.rf.75908b64796adb4659e1622c8a57495a.jpg"
+ },
+ "img0265": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142717_0010_SUPR_JPG_jpg.rf.fb1fa413307b36cfd43dd0b5d6768e20.jpg"
+ },
+ "img0266": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142719_0011_SUPR_JPG_jpg.rf.59a0ce463609918f40f3cf6daad84e25.jpg"
+ },
+ "img0267": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142721_0012_SUPR_JPG_jpg.rf.a1fc65def0a1136f4287e6bd2f908d10.jpg"
+ },
+ "img0268": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142729_0016_SUPR_JPG_jpg.rf.24d21fdb4058cb4f4734c18c79542a6b.jpg"
+ },
+ "img0269": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142943_0008_SUPR_JPG_jpg.rf.825b16cf37bcdc4f7ef1d03d7bc52a0f.jpg"
+ },
+ "img0270": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142945_0009_SUPR_JPG_jpg.rf.c19a240a26cef36035c60dc11cdb1945.jpg"
+ },
+ "img0271": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142947_0010_SUPR_JPG_jpg.rf.8da78adab9150d72059783f298df0eb4.jpg"
+ },
+ "img0272": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142949_0011_SUPR_JPG_jpg.rf.37cc5c44ded4ae9c4d275e266237c83b.jpg"
+ },
+ "img0273": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924142951_0012_SUPR_JPG_jpg.rf.20e89c2728395e6abe53a90777091dcd.jpg"
+ },
+ "img0274": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143003_0018_SUPR_JPG_jpg.rf.e425ee11489fa80aed34bfc474c8c403.jpg"
+ },
+ "img0275": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143052_0002_SUPR_JPG_jpg.rf.bc479c45039cf924aa24c6ae3c885229.jpg"
+ },
+ "img0276": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143054_0003_SUPR_JPG_jpg.rf.4e2aa4cf1c065d5c75b8c2f0cb569095.jpg"
+ },
+ "img0277": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143105_0008_SUPR_JPG_jpg.rf.6657323f04ef97e1fcba8e1c3afd55f5.jpg"
+ },
+ "img0278": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143107_0009_SUPR_JPG_jpg.rf.21a4b404790f7d936299e45bb50d8a09.jpg"
+ },
+ "img0279": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143109_0010_SUPR_JPG_jpg.rf.ac6cf7073f76b421a661a7bffede795d.jpg"
+ },
+ "img0280": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143111_0011_SUPR_JPG_jpg.rf.fc7129b88d30c90882fb84c2e4514ce9.jpg"
+ },
+ "img0281": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143115_0013_SUPR_JPG_jpg.rf.53452a109ff97515bdcf1ef4c4153c12.jpg"
+ },
+ "img0282": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143122_0016_SUPR_JPG_jpg.rf.b8bf0b400d04042cdbd9e64ef723aea2.jpg"
+ },
+ "img0283": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143345_0008_SUPR_JPG_jpg.rf.fdfe5c885411d20feccd1c40f60320f9.jpg"
+ },
+ "img0284": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143351_0011_SUPR_JPG_jpg.rf.d2b48077b28e01cc144858a1eaa8b92d.jpg"
+ },
+ "img0285": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143403_0017_SUPR_JPG_jpg.rf.0505872508a880507856eaff51537976.jpg"
+ },
+ "img0286": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143405_0018_SUPR_JPG_jpg.rf.def7c5615ad5769d4bb87363352b32a1.jpg"
+ },
+ "img0287": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143409_0020_SUPR_JPG_jpg.rf.354547f87bdb8d6b4fb7e417b44c9ed5.jpg"
+ },
+ "img0288": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143416_0023_SUPR_JPG_jpg.rf.9438e4fc861c9f9c820efbc0d1df752d.jpg"
+ },
+ "img0289": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143418_0024_SUPR_JPG_jpg.rf.4994c4f859fc5a8a3d0a8d68a9868f3e.jpg"
+ },
+ "img0290": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143420_0025_SUPR_JPG_jpg.rf.48faf48a13873033964c8b14f9fd6abd.jpg"
+ },
+ "img0291": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143424_0027_SUPR_JPG_jpg.rf.e30e7de6dc3dd700fa6f5082f02ad4cb.jpg"
+ },
+ "img0292": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143426_0028_SUPR_JPG_jpg.rf.49cc085ba59edfddb040f10503371ae0.jpg"
+ },
+ "img0293": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143428_0029_SUPR_JPG_jpg.rf.d65938bb6b573b43baabfbbe8d11a5db.jpg"
+ },
+ "img0294": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143603_0002_SUPR_JPG_jpg.rf.c50d2dc085f0aa4043610977a7e14a1f.jpg"
+ },
+ "img0295": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143605_0003_SUPR_JPG_jpg.rf.86b9d9289aaa2c8d29e8b1b234a1c42c.jpg"
+ },
+ "img0296": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143607_0004_SUPR_JPG_jpg.rf.825dd9a40c7dfda1bd2a6de3f8740a2a.jpg"
+ },
+ "img0297": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143609_0005_SUPR_JPG_jpg.rf.2f47b2c4132453440491fc665bc9a094.jpg"
+ },
+ "img0298": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143613_0007_SUPR_JPG_jpg.rf.fbab892dc28080f9a87ee8249914ffde.jpg"
+ },
+ "img0299": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143615_0008_SUPR_JPG_jpg.rf.17bbfe08d876c70493d769c4b9470d87.jpg"
+ },
+ "img0300": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143617_0009_SUPR_JPG_jpg.rf.89618b02efda2560cb11003fcbef65e0.jpg"
+ },
+ "img0301": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143621_0011_SUPR_JPG_jpg.rf.37b9a191cfa3e651394450de5346400c.jpg"
+ },
+ "img0302": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143627_0014_SUPR_JPG_jpg.rf.4e05842ccc3a9a39c23d368e69d27091.jpg"
+ },
+ "img0303": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143630_0015_SUPR_JPG_jpg.rf.89c84f9f9f20e76adcc72f7ec846c431.jpg"
+ },
+ "img0304": {
+  "status": "excluded",
+  "reason": "сессия g0027: рассеянная коррозия на всех элементах, рамками не выделить",
+  "boxes": [],
+  "file": "DJI_20210924143632_0016_SUPR_JPG_jpg.rf.3e4fb560b9666f2ffc14504c59120479.jpg"
+ },
+ "img0305": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20250111123926_0001_V_JPG_jpg.rf.6c655b5c8e1bf330cc42066a86d6f4e9.jpg"
+ },
+ "img0306": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20250111123927_0002_V_JPG_jpg.rf.76d9c68bf077c3d6d579d28fe8ba915e.jpg"
+ },
+ "img0307": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20250111123928_0003_V_JPG_jpg.rf.c13a142a40b22da7914f580a3d8be319.jpg"
+ },
+ "img0308": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20250111123930_0004_V_JPG_jpg.rf.7863eaf63a343f38fd91f592402f362c.jpg"
+ },
+ "img0309": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20250111123930_0005_V_JPG_jpg.rf.5f0a4e26c4625c3616d1ad967d216f05.jpg"
+ },
+ "img0310": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20250111123931_0006_V_JPG_jpg.rf.1fcca6e9b92ec08832b2c62f4eb8cbd8.jpg"
+ },
+ "img0311": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20250111123932_0007_V_JPG_jpg.rf.5f0e514d60c1240863bcef550515ebc4.jpg"
+ },
+ "img0312": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20250111123935_0009_V_JPG_jpg.rf.d7f943825ff5019d25c51da4e9755216.jpg"
+ },
+ "img0313": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20250111123935_0010_V_JPG_jpg.rf.fcef614953dfe51d8cf5ffd69a0ff707.jpg"
+ },
+ "img0314": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "DJI_20250111124028_0056_V_JPG_jpg.rf.c864c93ff335a7c99e5ec7c683966175.jpg"
+ },
+ "img0315": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_3542_jpg.rf.a754d28c56f63576343c65f46e369d6a.jpg"
+ },
+ "img0316": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_3613_jpg.rf.7d14de7941ba62253e923890428a9872.jpg"
+ },
+ "img0317": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_3614_jpg.rf.acc6c8efb539eb45431eaa8933e92d3e.jpg"
+ },
+ "img0318": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_3617_jpg.rf.031671468f8f8842c906f9b424fd9dbb.jpg"
+ },
+ "img0319": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_3618_jpg.rf.bff58647b39567c0b12e0ae130550ff1.jpg"
+ },
+ "img0320": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_4321_jpg.rf.369c600f07183bb16bf668aa1f7e1c2c.jpg"
+ },
+ "img0321": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_4322_jpg.rf.4a95fcab48285bd3bc6133afc9089189.jpg"
+ },
+ "img0322": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_4324_jpg.rf.7a8cb2eee9b80e8d4f2935744d8195d0.jpg"
+ },
+ "img0323": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_4325-1-_jpg.rf.0c12a7c93de57cd73c6dbc02675bb16f.jpg"
+ },
+ "img0324": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_4326_jpg.rf.658ae8f29a4db0b4f2d8661f96f43d29.jpg"
+ },
+ "img0325": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_4327_jpg.rf.6b320c242c6d865756d742db429d6552.jpg"
+ },
+ "img0326": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_4328_jpg.rf.0ed3f57b68af91ba659e1d95943e60b8.jpg"
+ },
+ "img0327": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_4330_jpg.rf.635be5310677626da5a6a78880385bcf.jpg"
+ },
+ "img0328": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_4331_jpg.rf.3d2b3fbb7885fcf28fca1ffa78a6410a.jpg"
+ },
+ "img0329": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_4333_jpg.rf.0c2aebb19d47059ad42c01fa85c56346.jpg"
+ },
+ "img0330": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_4335_jpg.rf.2e23afa97b7bf9d6d5602462cb6cc07d.jpg"
+ },
+ "img0331": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_5514_jpg.rf.5ad55497bf1b3af5670006940e1ada46.jpg"
+ },
+ "img0332": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_5515_jpg.rf.34adb721f671507ff13c17230751ee69.jpg"
+ },
+ "img0333": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     174.7,
+     189.3,
+     446.4,
+     549.1
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5710_jpg.rf.4f9fd90f322eb858f5ee19a783f6f2fd.jpg"
+ },
+ "img0334": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.8,
+     149.4,
+     445.1,
+     493.6
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5712_jpg.rf.ba2d318473dbe6348e3e84d70dbccdca.jpg"
+ },
+ "img0335": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     130.9,
+     136.4,
+     399.8,
+     561.5
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5713_jpg.rf.c64d2bf2b9f06ab8b4b2e3ba47029795.jpg"
+ },
+ "img0336": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     40.0,
+     130.0,
+     590.0,
+     640.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "note": "отверстие в металле узла",
+  "file": "IMG_5714_jpg.rf.8daa92c33309b6eb694587fed87b0332.jpg"
+ },
+ "img0337": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     80.0,
+     40.0,
+     570.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5715_jpg.rf.7e4c91d10cf89d57ee07ecee32a0d5a3.jpg"
+ },
+ "img0338": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.2,
+     218.9,
+     406.6,
+     639.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5716_jpg.rf.2c6d3d071efbfdc4b23d60622437d466.jpg"
+ },
+ "img0339": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     60.0,
+     30.0,
+     640.0,
+     410.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5718_jpg.rf.930ed3c7a0f40425aaf2eb3249ef4160.jpg"
+ },
+ "img0340": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     110.0,
+     30.0,
+     640.0,
+     580.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5719_jpg.rf.f0eaf0d64d0bf578b4910c313d96d36a.jpg"
+ },
+ "img0341": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     263.3,
+     390.2,
+     638.3,
+     547.3
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5723_jpg.rf.f0af9381e4ff381f3749c9c407db129c.jpg"
+ },
+ "img0342": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     210.0,
+     310.0,
+     450.0,
+     580.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5724_jpg.rf.899341b5755f911fa64fbb3697fcac58.jpg"
+ },
+ "img0343": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     200.0,
+     330.0,
+     440.0,
+     580.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5725_jpg.rf.d06b4c9941a109a31456d931b40805fb.jpg"
+ },
+ "img0344": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.4,
+     229.6,
+     431.7,
+     516.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5726_jpg.rf.ab5701d329882882c720666321ded4ed.jpg"
+ },
+ "img0345": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     218.7,
+     306.4,
+     301.8,
+     363.6
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5728_jpg.rf.de3e0a9a50828e9192a86626fbb8f941.jpg"
+ },
+ "img0346": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     330.0,
+     235.0,
+     500.0,
+     370.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5729_jpg.rf.0d2ce1dbe0e7b8cdca21fea7514e1b8a.jpg"
+ },
+ "img0347": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     219.0,
+     258.3,
+     336.4,
+     410.0
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5730_jpg.rf.64d4bb8ad7352bfa290b6017131a9c6e.jpg"
+ },
+ "img0348": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     258.3,
+     307.0,
+     340.8,
+     410.1
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5731_jpg.rf.dd417106bb10077bd854cb6d5c72fa55.jpg"
+ },
+ "img0349": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     46.0,
+     278.5,
+     391.7,
+     416.5
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5732_jpg.rf.042eff9fe95e1c53abf142d256475c9d.jpg"
+ },
+ "img0350": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     90.7,
+     307.4,
+     551.5,
+     436.2
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5733_jpg.rf.cad0a0558753d55a698546e174b9497c.jpg"
+ },
+ "img0351": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     152.8,
+     322.1,
+     598.8,
+     451.6
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5734_jpg.rf.bf120cc569b83d1677f2a541563ea99d.jpg"
+ },
+ "img0352": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     37.1,
+     284.0,
+     397.0,
+     473.0
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5735_jpg.rf.790da40ce1ccb875d092b66b1e9cfdea.jpg"
+ },
+ "img0353": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     217.0,
+     234.7,
+     399.9,
+     362.0
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5736_jpg.rf.8474c04559b408849877978cd30c306c.jpg"
+ },
+ "img0354": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     167.7,
+     234.4,
+     381.9,
+     388.4
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5737_jpg.rf.95a86b82660a1e9620254945893274e2.jpg"
+ },
+ "img0355": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     294.3,
+     286.9,
+     474.4,
+     373.4
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5753_jpg.rf.7f4f48c4fa08e095219437c4a792e47f.jpg"
+ },
+ "img0356": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     190.0,
+     270.0,
+     300.0,
+     360.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5771_jpg.rf.2a75cd04f4687547e02d8f52f337e28f.jpg"
+ },
+ "img0357": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     263.8,
+     138.8,
+     335.6,
+     626.6
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5774_jpg.rf.7a38d8642223b7a09b4225473b5dce72.jpg"
+ },
+ "img0358": {
+  "status": "excluded",
+  "reason": "слабый подтёк, неясно",
+  "boxes": [],
+  "file": "IMG_5776_jpg.rf.7b0631be3a1a82b620e394e5f175e3a5.jpg"
+ },
+ "img0359": {
+  "status": "excluded",
+  "reason": "рассеянные пятна ржавчины по трубе",
+  "boxes": [],
+  "file": "IMG_5777_jpg.rf.bc39cebfb119eca142d92e907f58c8ba.jpg"
+ },
+ "img0360": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     270.0,
+     0.0,
+     345.0,
+     630.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5778_jpg.rf.a526dcff86a5a329a2046f697fbb8ded.jpg"
+ },
+ "img0361": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     113.7,
+     204.2,
+     485.9,
+     638.6
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5779_jpg.rf.1524316710a5ae6ab7544c3d4a1c32b7.jpg"
+ },
+ "img0362": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.3,
+     300.2,
+     374.8,
+     639.4
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5780_jpg.rf.c8802002c272421592805c47db81c062.jpg"
+ },
+ "img0363": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.9,
+     266.3,
+     489.1,
+     364.1
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5782_jpg.rf.84d8ba584e449b6ae849ca4dfd0b8f20.jpg"
+ },
+ "img0364": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.7,
+     406.3,
+     639.1,
+     539.4
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "note": "царапина на краске не считается трещиной",
+  "file": "IMG_5786_jpg.rf.33ea3e86234fdaa04638b47773fa9ef1.jpg"
+ },
+ "img0365": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     13.3,
+     425.4,
+     639.7,
+     633.9
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5788_jpg.rf.74042c9b55e1dd0d66120792302acef7.jpg"
+ },
+ "img0366": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     240.0,
+     200.0,
+     330.0,
+     520.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5790_jpg.rf.afe1b6961475115834d1a8d8c657b9ef.jpg"
+ },
+ "img0367": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     268.5,
+     203.3,
+     391.9,
+     428.3
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5792_jpg.rf.45393b4365c4432a9a7e3aab284bd4b3.jpg"
+ },
+ "img0368": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.0,
+     200.4,
+     639.1,
+     635.4
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     148.9,
+     0.1,
+     467.1,
+     208.2
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5845_jpg.rf.c05e1d1bf66acb814560f5d2ffe83da6.jpg"
+ },
+ "img0369": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     155.7,
+     268.3,
+     429.5,
+     409.4
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5865_jpg.rf.de3cb0a5020721d5dba83d46d75e0f1a.jpg"
+ },
+ "img0370": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     3.5,
+     373.6,
+     322.2,
+     627.2
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5866_jpg.rf.eb53476de7431536f445d2dc482a7099.jpg"
+ },
+ "img0371": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     294.6,
+     310.3,
+     499.2,
+     477.4
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5867_jpg.rf.5a78da6d50db0e988e2d28fca47951c5.jpg"
+ },
+ "img0372": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     220.0,
+     235.0,
+     460.0,
+     410.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5868_jpg.rf.73574c03984a1dc52a687043b4b5826b.jpg"
+ },
+ "img0373": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     174.0,
+     299.3,
+     353.1,
+     489.4
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5869_jpg.rf.0b0147c9824ae4681322742bd0292f4c.jpg"
+ },
+ "img0374": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     215.0,
+     2.8,
+     373.6,
+     637.4
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5872_jpg.rf.b01bbe1eae0802426cb4682a46696dbc.jpg"
+ },
+ "img0375": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     281.7,
+     257.4,
+     346.8,
+     404.2
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5873_jpg.rf.a6441d6cc7bfa833245c6b561be5cd15.jpg"
+ },
+ "img0376": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     190.0,
+     0.0,
+     380.0,
+     640.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5875_jpg.rf.b387de491f61cb3943eab3ebb266f79e.jpg"
+ },
+ "img0377": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     195.4,
+     279.1,
+     287.6,
+     419.4
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5876_jpg.rf.c8566723d5f77f61ad75a0bed93774ee.jpg"
+ },
+ "img0378": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     187.5,
+     248.1,
+     287.8,
+     428.1
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5879_jpg.rf.c3a3e864d5fb220b27d8217eb2fa57b1.jpg"
+ },
+ "img0379": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     250.8,
+     161.5,
+     340.4,
+     310.2
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5880_jpg.rf.581fc60ad5beb31215b570214a885447.jpg"
+ },
+ "img0380": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     235.7,
+     224.2,
+     311.2,
+     396.8
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5881_jpg.rf.d6c731433a346be21a4dfd12f4127b12.jpg"
+ },
+ "img0381": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     25.0,
+     275.0,
+     435.0,
+     335.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5885_jpg.rf.30df04c2a933c8d714a6a3de403d9b73.jpg"
+ },
+ "img0382": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     108.6,
+     281.4,
+     564.5,
+     406.3
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5886_jpg.rf.17a3c01410051a98622548867bf0b3a7.jpg"
+ },
+ "img0383": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     0.0,
+     640.0,
+     440.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5889_jpg.rf.76244607ddf28e4eaa7a2ee2b76d9156.jpg"
+ },
+ "img0384": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.8,
+     210.2,
+     637.2,
+     409.0
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5896_jpg.rf.404de2aa18ceb4861e51e1ed9abc019f.jpg"
+ },
+ "img0385": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     85.0,
+     0.0,
+     525.0,
+     420.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5938_jpg.rf.7f699367947613058d8819e6d1881b5d.jpg"
+ },
+ "img0386": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     251.5,
+     240.6,
+     495.3,
+     525.7
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5939_jpg.rf.ab488cdf66b185ac3628d51aee400a89.jpg"
+ },
+ "img0387": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     3.2,
+     212.1,
+     579.3,
+     455.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5940_jpg.rf.8e5c587c4ea6dee8d74a52a1a01b19ef.jpg"
+ },
+ "img0388": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     0.0,
+     435.0,
+     390.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_5941_jpg.rf.edf6a095d7e2ce1c4abec89a5a10fc7a.jpg"
+ },
+ "img0389": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     135.1,
+     272.3,
+     638.1,
+     517.2
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5942_jpg.rf.22db1a22dad4fe2dad5732ebcc35e533.jpg"
+ },
+ "img0390": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.0,
+     333.8,
+     639.6,
+     591.4
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5943_jpg.rf.49be07180e6a6b0b354bf7b6099ff402.jpg"
+ },
+ "img0391": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     175.6,
+     201.7,
+     449.8,
+     496.5
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5944_jpg.rf.51b7d399b9403d270a255bd5a160ca20.jpg"
+ },
+ "img0392": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     170.6,
+     209.5,
+     460.5,
+     491.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5945_jpg.rf.9e6e6d90015ee0715697e18fb1e6249d.jpg"
+ },
+ "img0393": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.2,
+     307.4,
+     412.5,
+     566.3
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5946_jpg.rf.842044fa7ff76d1d5eaec4e34af95f0b.jpg"
+ },
+ "img0394": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     170.8,
+     249.4,
+     434.8,
+     382.4
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_5947_jpg.rf.acfffde0547f69581d90df72107bd9d1.jpg"
+ },
+ "img0395": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     0.0,
+     520.0,
+     640.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6029_jpg.rf.03585de446b8982511408efda92ca92c.jpg"
+ },
+ "img0396": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     33.1,
+     167.0,
+     512.3,
+     490.3
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6030_jpg.rf.9bb18ac8e1544865f08f3b9fda522631.jpg"
+ },
+ "img0397": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     270.0,
+     0.0,
+     465.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6033_jpg.rf.1349deae8fbc0f7dbce019759c7c19d9.jpg"
+ },
+ "img0398": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     60.0,
+     40.0,
+     560.0,
+     420.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6034_jpg.rf.119e4837a90536eca1fbc1c00a7f1c9f.jpg"
+ },
+ "img0399": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     20.0,
+     180.0,
+     490.0,
+     360.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     200.0,
+     380.0,
+     490.0,
+     620.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6036_jpg.rf.6dbf4e2d91cc2eb19b879f5eb5622229.jpg"
+ },
+ "img0400": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     110.0,
+     150.0,
+     440.0,
+     600.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6037_jpg.rf.532d08b4717bc0ce6ed3b843bdae1426.jpg"
+ },
+ "img0401": {
+  "status": "excluded",
+  "reason": "единичные точки ржавчины < 30 px",
+  "boxes": [],
+  "file": "IMG_6039_jpg.rf.05ed10a6fae0320e3791ac7e010a7bae.jpg"
+ },
+ "img0402": {
+  "status": "excluded",
+  "reason": "слабый подтёк, неясно",
+  "boxes": [],
+  "file": "IMG_6040_jpg.rf.b1b137c55c6264b7bf86e8d13ad2e90f.jpg"
+ },
+ "img0403": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6041_jpg.rf.1a4b8f74dadaeba3fc8f3f92eb29bbe7.jpg"
+ },
+ "img0404": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.2,
+     224.5,
+     311.2,
+     638.1
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6042_jpg.rf.fb107173c403326b30a3925b28fbeeaa.jpg"
+ },
+ "img0405": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     70.6,
+     81.0,
+     500.1,
+     572.1
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6045_jpg.rf.4539755a1eecb1e1b963fb33b279aaee.jpg"
+ },
+ "img0406": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     334.5,
+     370.0,
+     639.5,
+     639.6
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6047_jpg.rf.1b67d8a17ec030bac7947ff2d3f255ed.jpg"
+ },
+ "img0407": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     215.0,
+     60.0,
+     365.0,
+     590.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6048_jpg.rf.b91f4de3434ce4933c059002bff13191.jpg"
+ },
+ "img0408": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     300.1,
+     340.5,
+     346.7,
+     592.3
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6050_jpg.rf.60d3f7e06138189a5ba0ffd35fb9ca78.jpg"
+ },
+ "img0409": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     110.1,
+     244.0,
+     255.1,
+     515.2
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6052_jpg.rf.8ec00c32aaf412bdd757ae8f3194afb6.jpg"
+ },
+ "img0410": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     40.0,
+     0.0,
+     640.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6056_jpg.rf.9e15edaf3ff8bd1599c64fea6686afa8.jpg"
+ },
+ "img0411": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     39.4,
+     293.8,
+     610.2,
+     563.5
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "note": "сухая трава / гнездо в нижней части шкафа",
+  "file": "IMG_6057_jpg.rf.ac6b3666112bdf5b97b1bae1caf5af02.jpg"
+ },
+ "img0412": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     0.0,
+     450.0,
+     640.0,
+     640.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6058_jpg.rf.93efc93a570589da6acf8a657dae0be9.jpg"
+ },
+ "img0413": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     360.4,
+     186.5,
+     638.3,
+     283.4
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.0,
+     263.3,
+     210.4,
+     331.4
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6059_jpg.rf.ed3d46b09c9dc5033ab230451c9eb00d.jpg"
+ },
+ "img0414": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     260.1,
+     0.9,
+     468.6,
+     624.2
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6060_jpg.rf.709b7496d7d327e4d0cf32f73d2650a1.jpg"
+ },
+ "img0415": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     80.0,
+     640.0,
+     505.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   },
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     100.0,
+     500.0,
+     640.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6061_jpg.rf.2e20d8f56376410a7264f8ddb9e6abfd.jpg"
+ },
+ "img0416": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.0,
+     132.8,
+     531.1,
+     637.3
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "foreign_object",
+    "xyxy": [
+     10.0,
+     470.0,
+     300.0,
+     600.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6062_jpg.rf.9cd06fc639194b1ab19ede4ad7b6cf7d.jpg"
+ },
+ "img0417": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     10.0,
+     160.0,
+     180.0,
+     270.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6063_jpg.rf.2ce133d1268e40a0ff246968e395dcba.jpg"
+ },
+ "img0418": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     160.0,
+     0.0,
+     640.0,
+     330.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     175.0,
+     160.0,
+     320.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6127_jpg.rf.659e92cf93e7df81ba87b549aad1137c.jpg"
+ },
+ "img0419": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     85.0,
+     0.0,
+     575.0,
+     375.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6128_jpg.rf.0bc7c7e74c034cadd42af69fea64d3f4.jpg"
+ },
+ "img0420": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     90.0,
+     0.0,
+     520.0,
+     450.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6129_jpg.rf.91b48cf7747457d440a44c77a145abb4.jpg"
+ },
+ "img0421": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     0.0,
+     640.0,
+     305.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     70.0,
+     300.0,
+     375.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6131_jpg.rf.692469c28fcbc9df5e9e99a8938cae39.jpg"
+ },
+ "img0422": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     60.0,
+     0.0,
+     640.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6132_jpg.rf.ab841e6a530d8474231fa3c72c7d879a.jpg"
+ },
+ "img0423": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.3,
+     391.3,
+     342.1,
+     555.6
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     300.0,
+     0.0,
+     590.0,
+     470.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6133_jpg.rf.5a766e82daa4ba1e326c42aca3056de9.jpg"
+ },
+ "img0424": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     44.6,
+     419.1,
+     637.0,
+     638.2
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6134_jpg.rf.cb1534cb21bc1973a851a051d739be2d.jpg"
+ },
+ "img0425": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.2,
+     273.0,
+     639.1,
+     637.2
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6135_jpg.rf.a659d7fdbbb4103fe3d87047002c5093.jpg"
+ },
+ "img0426": {
+  "status": "excluded",
+  "reason": "рассеянная коррозия по всем элементам кадра",
+  "boxes": [],
+  "file": "IMG_6136_jpg.rf.9ef5cc6bf63273b8f41f05ac4855e762.jpg"
+ },
+ "img0427": {
+  "status": "excluded",
+  "reason": "рассеянная коррозия по всем элементам кадра",
+  "boxes": [],
+  "file": "IMG_6137_jpg.rf.fee56240cdbf59a9d43884f24510bde2.jpg"
+ },
+ "img0428": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.7,
+     262.9,
+     636.2,
+     638.0
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6138_jpg.rf.95c825eeb25b4298a7af616440371cf5.jpg"
+ },
+ "img0429": {
+  "status": "excluded",
+  "reason": "рассеянная коррозия по всем элементам кадра",
+  "boxes": [],
+  "file": "IMG_6139_jpg.rf.f7f69941ffefc2c302eae114665d4961.jpg"
+ },
+ "img0430": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.4,
+     48.5,
+     314.0,
+     464.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.2,
+     272.6,
+     637.7,
+     635.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6140_jpg.rf.b6728c225964e8fda5bf2375c776800a.jpg"
+ },
+ "img0431": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     263.2,
+     71.0,
+     482.7,
+     411.7
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6142_jpg.rf.3486baaa5cee17864af50a67365c43a7.jpg"
+ },
+ "img0432": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     134.2,
+     148.6,
+     384.7,
+     638.7
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     0.0,
+     640.0,
+     155.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6143_jpg.rf.bd1f5e3045a9d455b908d47d7e6f71af.jpg"
+ },
+ "img0433": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     166.8,
+     209.0,
+     373.2,
+     452.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     5.0,
+     280.0,
+     640.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6146_jpg.rf.bc90080fe84d8888e1159adf8b40d22b.jpg"
+ },
+ "img0434": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     176.9,
+     215.7,
+     356.6,
+     433.6
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     280.0,
+     640.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6147_jpg.rf.d68babfd20021d973cb470deed2acaac.jpg"
+ },
+ "img0435": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.5,
+     539.3,
+     630.9,
+     639.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6153_jpg.rf.7dd1f62aedd806b5fcd75cee18adf602.jpg"
+ },
+ "img0436": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     365.5,
+     519.0,
+     639.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6154_jpg.rf.4672023041c5f1a429c1940949d80d61.jpg"
+ },
+ "img0437": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     90.0,
+     30.0,
+     175.0,
+     475.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     181.9,
+     425.6,
+     572.3,
+     615.8
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6155_jpg.rf.dae02c3622195d815b34fe6e512996e2.jpg"
+ },
+ "img0438": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     138.6,
+     104.5,
+     271.4,
+     638.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6156_jpg.rf.564d759bad77d6da4ec1accad0242ddf.jpg"
+ },
+ "img0439": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     5.0,
+     120.0,
+     470.0,
+     355.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6157_jpg.rf.9d284876c8c748002473ba9f0872c8fb.jpg"
+ },
+ "img0440": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     155.0,
+     0.0,
+     370.0,
+     635.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6158_jpg.rf.a96df8f16edf6c4d30e5bce5b3dc254f.jpg"
+ },
+ "img0441": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     130.0,
+     180.0,
+     470.0,
+     390.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6162_jpg.rf.56073cd05214b7a017f640881b3301a7.jpg"
+ },
+ "img0442": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     20.0,
+     0.0,
+     400.0,
+     330.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6163_jpg.rf.ab5d660e3db494b6d1e4f132d4a46a2c.jpg"
+ },
+ "img0443": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.6,
+     99.1,
+     638.3,
+     522.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6164_jpg.rf.909b8876f29c27a8b4b9b125596be5ff.jpg"
+ },
+ "img0444": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6272_jpg.rf.22c69310a68f2b1fbf592933ade108bf.jpg"
+ },
+ "img0445": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6273_jpg.rf.f697cf39446a8a82abe19b4a74204826.jpg"
+ },
+ "img0446": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6274_jpg.rf.9cc4c5cb29a9ecaaee41dfcd38fa7be5.jpg"
+ },
+ "img0447": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6279_jpg.rf.f395ef92f70bbbc69b261cd5984ffa06.jpg"
+ },
+ "img0448": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6281_jpg.rf.f94a2c47e54aa4ab83c0546c5027be5a.jpg"
+ },
+ "img0449": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6282_jpg.rf.09b3d8fa4fa56c34bcbad5ea999850e4.jpg"
+ },
+ "img0450": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6283_jpg.rf.ccd6548669cee4c7dfe41cef8a6b72a1.jpg"
+ },
+ "img0451": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6285_jpg.rf.f66ebd7705f9499229689130e150e6b1.jpg"
+ },
+ "img0452": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     310.8,
+     440.1,
+     448.8,
+     610.3
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6287_jpg.rf.95971dc1c91870d822a7d2ef6cce9363.jpg"
+ },
+ "img0453": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     154.5,
+     300.6,
+     375.2,
+     537.0
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     440.0,
+     385.0,
+     590.0,
+     535.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6290_jpg.rf.9abeca6c9230dcb7106b5d419622c352.jpg"
+ },
+ "img0454": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6306_jpg.rf.24e50d08c0f87613a3279ad9ca78785a.jpg"
+ },
+ "img0455": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6307_jpg.rf.8c5374614b136d3550ca258156a93b27.jpg"
+ },
+ "img0456": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6308_jpg.rf.46871a0c261059bdfd3b54a6404dfafc.jpg"
+ },
+ "img0457": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6309_jpg.rf.4ff90032c220639a1a7aee47d17b4781.jpg"
+ },
+ "img0458": {
+  "status": "excluded",
+  "reason": "болт на бетоне, признаки коррозии неочевидны",
+  "boxes": [],
+  "file": "IMG_6312_jpg.rf.360896c73d772b81fa87d462d51fe3f2.jpg"
+ },
+ "img0459": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6317_jpg.rf.b68b5b7c5fb2bd101a9e67bf9ff1e7d7.jpg"
+ },
+ "img0460": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     217.5,
+     0.7,
+     638.2,
+     504.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6348_jpg.rf.3f1a09811191f086836ecd40172ce6ac.jpg"
+ },
+ "img0461": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6351_jpg.rf.c1ea767bf60b2054d00540cbd440e7cd.jpg"
+ },
+ "img0462": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6353_jpg.rf.e0c5a44655cb93bbdac928fa3e4d0020.jpg"
+ },
+ "img0463": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6354_jpg.rf.4e8ba30e3a97c8733ebc530dbf896206.jpg"
+ },
+ "img0464": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.0,
+     310.0,
+     637.4,
+     637.8
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6356_jpg.rf.5abec4ec58daff4b7bab57ffac16218f.jpg"
+ },
+ "img0465": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.1,
+     127.7,
+     637.7,
+     314.1
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6357_jpg.rf.2cebecf592d088dd973eafddc13896d0.jpg"
+ },
+ "img0466": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     225.0,
+     300.0,
+     440.0,
+     440.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6358_jpg.rf.aec6b4d71cc408c356761600b33bbef6.jpg"
+ },
+ "img0467": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     126.7,
+     0.5,
+     243.3,
+     180.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6359_jpg.rf.6ca73ee87045b7eefab68a1ab723a34c.jpg"
+ },
+ "img0468": {
+  "status": "excluded",
+  "reason": "слабая равномерная ржавчина по трубам",
+  "boxes": [],
+  "file": "IMG_6360_jpg.rf.61f7d0905d7c9d8bc3142acfa1ce7dc7.jpg"
+ },
+ "img0469": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     115.2,
+     185.0,
+     345.4,
+     638.2
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6362_jpg.rf.fe50343ec02870f005888728e873a4c3.jpg"
+ },
+ "img0470": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.1,
+     114.6,
+     300.5,
+     568.6
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6363_jpg.rf.fceb1507fcfa3ab4753b44b17f062613.jpg"
+ },
+ "img0471": {
+  "status": "excluded",
+  "reason": "слабая равномерная ржавчина по трубам",
+  "boxes": [],
+  "file": "IMG_6366_jpg.rf.c3360b1371a9732edabf77708aa018b5.jpg"
+ },
+ "img0472": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     150.0,
+     330.0,
+     280.0,
+     420.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6367_jpg.rf.34a85d1260626678daa5408924302adf.jpg"
+ },
+ "img0473": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     233.6,
+     0.4,
+     468.1,
+     639.5
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6368_jpg.rf.91dc6681c9661d905df64163e0bd21b6.jpg"
+ },
+ "img0474": {
+  "status": "excluded",
+  "reason": "грязная пластина, коррозия неочевидна",
+  "boxes": [],
+  "file": "IMG_6371_jpg.rf.232741d09da6e62f24aebe596ced349c.jpg"
+ },
+ "img0475": {
+  "status": "excluded",
+  "reason": "неясный объект",
+  "boxes": [],
+  "file": "IMG_6372_jpg.rf.4b735225008b725d351da7939d567f2d.jpg"
+ },
+ "img0476": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.3,
+     205.6,
+     639.3,
+     470.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6374_jpg.rf.f45760b72c2fc0b95bfcf302857d026e.jpg"
+ },
+ "img0477": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6375_jpg.rf.513afe0e761db561db30bd65f9d69c1b.jpg"
+ },
+ "img0478": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     60.0,
+     0.0,
+     640.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6376_jpg.rf.3a50d40ca11f0adba87f86dc6b0601bd.jpg"
+ },
+ "img0479": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     0.0,
+     600.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "IMG_6377_jpg.rf.59d9d1610192226b91267c67ee881333.jpg"
+ },
+ "img0480": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     112.9,
+     304.1,
+     639.1,
+     531.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6379_jpg.rf.cb95e054149965e5e0c7bdb3237b9261.jpg"
+ },
+ "img0481": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     80.3,
+     202.9,
+     636.1,
+     521.2
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6381_jpg.rf.86dacbaae0a7bc5910cb8562f200a08e.jpg"
+ },
+ "img0482": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     49.0,
+     21.4,
+     626.7,
+     427.7
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6382_jpg.rf.afb2ad39dac73b7ac161cc6d7c5420a8.jpg"
+ },
+ "img0483": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     56.7,
+     83.8,
+     397.5,
+     545.0
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "IMG_6386_jpg.rf.37351d4d7399ea5cd5e9610fd383a4b8.jpg"
+ },
+ "img0484": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6429_jpg.rf.ae071ff0920e8fcfbb6f67c966adc040.jpg"
+ },
+ "img0485": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6430_jpg.rf.a601cffe9c1b969590ed1ffacef54db2.jpg"
+ },
+ "img0486": {
+  "status": "excluded",
+  "reason": "сломанный торец трубы, не относится к выбранным классам",
+  "boxes": [],
+  "file": "IMG_6504_jpg.rf.5694b84778971384c58aafcba1a26218.jpg"
+ },
+ "img0487": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6505_jpg.rf.2a82183bc984863c27b6809217f4982a.jpg"
+ },
+ "img0488": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6506_jpg.rf.b9727bae30966692efcd8211fc9cc009.jpg"
+ },
+ "img0489": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6859_jpg.rf.37edfb0a801b920645fba27a9f1fc915.jpg"
+ },
+ "img0490": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6861_jpg.rf.76ec0f02f614a67b5bdb7e2d2f96a344.jpg"
+ },
+ "img0491": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6863_jpg.rf.0f61c8442a984a502cf2bc76ea044b52.jpg"
+ },
+ "img0492": {
+  "status": "excluded",
+  "reason": "износ краски с бурыми подтёками, коррозия неочевидна",
+  "boxes": [],
+  "file": "IMG_6864_jpg.rf.5b60b1213bd73337454cb436a17b79fd.jpg"
+ },
+ "img0493": {
+  "status": "excluded",
+  "reason": "износ краски с бурыми подтёками, коррозия неочевидна",
+  "boxes": [],
+  "file": "IMG_6865_jpg.rf.68eeb57dfaaa00c2964e36568d6ac104.jpg"
+ },
+ "img0494": {
+  "status": "excluded",
+  "reason": "износ краски с бурыми подтёками, коррозия неочевидна",
+  "boxes": [],
+  "file": "IMG_6867_jpg.rf.8a3579b34221a8aa202c10a13288ea89.jpg"
+ },
+ "img0495": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6868_jpg.rf.6a10a64b3e81b8c57b23cb5d981e630c.jpg"
+ },
+ "img0496": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6869_jpg.rf.924c36afdcb388f61d125e3d6c0235b5.jpg"
+ },
+ "img0497": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6870_jpg.rf.16a6fc32a88e42f23571373d71b0378a.jpg"
+ },
+ "img0498": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6871_jpg.rf.ee8e24fb2c16425261bde737f03c4683.jpg"
+ },
+ "img0499": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6872_jpg.rf.a5118ccde5568cdadfb0cf126a40884a.jpg"
+ },
+ "img0500": {
+  "status": "excluded",
+  "reason": "износ краски, коррозия неочевидна",
+  "boxes": [],
+  "file": "IMG_6873_jpg.rf.5ebb0b8fac6ad246f8d5474cf02341d1.jpg"
+ },
+ "img0501": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6875_jpg.rf.d3ef1b0300da99df145cc496238a479b.jpg"
+ },
+ "img0502": {
+  "status": "excluded",
+  "reason": "износ краски, коррозия неочевидна",
+  "boxes": [],
+  "file": "IMG_6878_jpg.rf.53ffc1fa41277ab8dfb62efb9633e19e.jpg"
+ },
+ "img0503": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6880_jpg.rf.edae35b6c0bea0581be5d821285967ff.jpg"
+ },
+ "img0504": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6881_jpg.rf.3f679cc986f2df891cb775263d411d51.jpg"
+ },
+ "img0505": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6882_jpg.rf.29d92d2689eba0b6c8b19ef73ef55fbc.jpg"
+ },
+ "img0506": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6883_jpg.rf.271a2f6b708fa200f4f96abfa18e5189.jpg"
+ },
+ "img0507": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6884_jpg.rf.1cb9a7479d77f2608eeef424980f1b3e.jpg"
+ },
+ "img0508": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6885_jpg.rf.04691d174276a386da2404f0e1d134a6.jpg"
+ },
+ "img0509": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6886_jpg.rf.ccf1efdf3930154edf45d3aec6b43950.jpg"
+ },
+ "img0510": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "IMG_6887_jpg.rf.3e7d492555ad73edec399f703bae1426.jpg"
+ },
+ "img0511": {
+  "status": "excluded",
+  "reason": "износ краски, коррозия неочевидна",
+  "boxes": [],
+  "file": "IMG_6889_jpg.rf.7d37d1370837b2df7db8923f6de9a72a.jpg"
+ },
+ "img0512": {
+  "status": "excluded",
+  "reason": "износ краски, коррозия неочевидна",
+  "boxes": [],
+  "file": "IMG_6891_jpg.rf.255e9cb10e5ce3521b57ac022e7b7bbe.jpg"
+ },
+ "img0513": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     328.8,
+     63.2,
+     422.8,
+     175.7
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "Korosi-2_jpeg_jpg.rf.92c28fe276e949ef20ab586d056f137b.jpg"
+ },
+ "img0514": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     229.0,
+     269.5,
+     297.7,
+     407.6
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     325.0,
+     240.0,
+     385.0,
+     380.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "Korosi_1_jpeg_jpg.rf.fe898376472d128a5bf1e2afc9d71ed2.jpg"
+ },
+ "img0515": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     369.7,
+     353.9,
+     472.0,
+     425.8
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     213.5,
+     328.1,
+     278.2,
+     412.1
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "Korosi_jpeg_jpg.rf.e84be55c567dd66c8b24239f00860b48.jpg"
+ },
+ "img0516": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "Outside-telecom-tower-47mts_jpeg.rf.4a78fcd6a210e3f288004da8a4e1283b.jpg"
+ },
+ "img0517": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack10_jpg.rf.d199790e58af7cab0310c21b7d36e3bf.jpg"
+ },
+ "img0518": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     17.6,
+     124.8,
+     630.8,
+     360.2
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "SurfaceCrack11_jpeg_jpg.rf.50db192e7418632b6b9b8962fa30b3a8.jpg"
+ },
+ "img0519": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     343.9,
+     245.4,
+     569.2,
+     419.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "crack",
+    "xyxy": [
+     30.0,
+     170.0,
+     520.0,
+     560.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack12_jpeg_jpg.rf.54f7fb1f6ab576565e8f7e4d0de18128.jpg"
+ },
+ "img0520": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     240.0,
+     295.0,
+     530.0,
+     375.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack12_jpg.rf.c72a1bb490a1242d0313c7c501a0af3d.jpg"
+ },
+ "img0521": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     270.0,
+     230.0,
+     460.0,
+     460.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack13_jpeg_jpg.rf.e9dcc5b9b7cffd40ea29b973ca840983.jpg"
+ },
+ "img0522": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     170.0,
+     225.0,
+     270.0,
+     310.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack14_jpeg_jpg.rf.87c1d83d908b2462321d19852f35df9f.jpg"
+ },
+ "img0523": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     60.0,
+     110.0,
+     540.0,
+     610.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack15_jpg.rf.5942582100747215abf44393d9694aba.jpg"
+ },
+ "img0524": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     119.9,
+     68.4,
+     470.1,
+     501.5
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "SurfaceCrack18_jpeg_jpg.rf.e17defb96af86af8031e878d86d60299.jpg"
+ },
+ "img0525": {
+  "status": "excluded",
+  "reason": "слабые линии, неотличимы от царапин",
+  "boxes": [],
+  "file": "SurfaceCrack18_jpg.rf.21aeb20ecb1eb5974c95bd4850c2ab7f.jpg"
+ },
+ "img0526": {
+  "status": "excluded",
+  "reason": "слабые линии, неотличимы от царапин",
+  "boxes": [],
+  "file": "SurfaceCrack19_jpg.rf.f4f23bfef8ebeffc4fa80f01656073df.jpg"
+ },
+ "img0527": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     0.0,
+     375.0,
+     250.0,
+     425.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack20_jpeg_jpg.rf.172044a1df749de494264c76301dd376.jpg"
+ },
+ "img0528": {
+  "status": "excluded",
+  "reason": "слабые линии, неотличимы от царапин",
+  "boxes": [],
+  "file": "SurfaceCrack20_jpg.rf.3f7c93268c55d04b9f8dd23b14c88f29.jpg"
+ },
+ "img0529": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     169.2,
+     41.2,
+     378.1,
+     154.0
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "SurfaceCrack21_jpeg_jpg.rf.cee6204c835016db30adec885e1f166b.jpg"
+ },
+ "img0530": {
+  "status": "excluded",
+  "reason": "грязь, трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack24_jpeg_jpg.rf.e797203dc19e69faff9a6a5d50520b3a.jpg"
+ },
+ "img0531": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack26_jpg.rf.550a1197b7d8bab8fb5c046971caf481.jpg"
+ },
+ "img0532": {
+  "status": "excluded",
+  "reason": "шов, не трещина",
+  "boxes": [],
+  "file": "SurfaceCrack28_jpeg_jpg.rf.e697c5002858878554fb5bbd63acc227.jpg"
+ },
+ "img0533": {
+  "status": "excluded",
+  "reason": "слабые линии, неотличимы от царапин",
+  "boxes": [],
+  "file": "SurfaceCrack29_jpeg_jpg.rf.eeb935380a3f9e4f85a09f0067aff26e.jpg"
+ },
+ "img0534": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     267.8,
+     90.1,
+     347.4,
+     482.6
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "SurfaceCrack2_jpeg_jpg.rf.bd1a3d621ffb51c53c3d5b12092e7b8a.jpg"
+ },
+ "img0535": {
+  "status": "excluded",
+  "reason": "слабые линии, неотличимы от царапин",
+  "boxes": [],
+  "file": "SurfaceCrack2_jpg.rf.f137f8757ab22f5e23536b71e317f4d9.jpg"
+ },
+ "img0536": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack31_jpeg_jpg.rf.58490072137a98b2289c682a48bd7d0d.jpg"
+ },
+ "img0537": {
+  "status": "excluded",
+  "reason": "слабые линии, неотличимы от царапин",
+  "boxes": [],
+  "file": "SurfaceCrack31_jpg.rf.47d02326f8319e46ca888f196ccc989e.jpg"
+ },
+ "img0538": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     150.0,
+     160.0,
+     500.0,
+     215.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack32_jpg.rf.9b9cf251f79e97f99ce8372808e56bcd.jpg"
+ },
+ "img0539": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     2.6,
+     207.8,
+     638.8,
+     361.2
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "SurfaceCrack33_jpeg_jpg.rf.a1d35ff32742e6db7e46c302615cf8a9.jpg"
+ },
+ "img0540": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     193.6,
+     291.6,
+     422.5,
+     403.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "SurfaceCrack34_jpg.rf.dfbbff8e4405b82f8e83050af47e1a65.jpg"
+ },
+ "img0541": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     31.7,
+     205.7,
+     624.8,
+     503.1
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "SurfaceCrack35_jpeg_jpg.rf.d49ebaf2964d6955aa94463984468246.jpg"
+ },
+ "img0542": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     397.6,
+     335.1,
+     576.7,
+     571.6
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "SurfaceCrack36_jpeg_jpg.rf.e66fe41143eea705e7ca9ee5782c61a5.jpg"
+ },
+ "img0543": {
+  "status": "excluded",
+  "reason": "продольный шов, не трещина",
+  "boxes": [],
+  "file": "SurfaceCrack36_jpg.rf.d0ef05938ea5c53f7d1163ed021c7cc3.jpg"
+ },
+ "img0544": {
+  "status": "excluded",
+  "reason": "потёртость",
+  "boxes": [],
+  "file": "SurfaceCrack37_jpeg_jpg.rf.bbc8540e0dac3ff38a64b8e37f3a7290.jpg"
+ },
+ "img0545": {
+  "status": "excluded",
+  "reason": "грязь",
+  "boxes": [],
+  "file": "SurfaceCrack37_jpg.rf.2ac760e2262e1a3a0c52a6294063eae3.jpg"
+ },
+ "img0546": {
+  "status": "excluded",
+  "reason": "грязь",
+  "boxes": [],
+  "file": "SurfaceCrack38_jpg.rf.c7fe63de21d67ed07ac52fa5b0867927.jpg"
+ },
+ "img0547": {
+  "status": "excluded",
+  "reason": "блик или шов, неясно",
+  "boxes": [],
+  "file": "SurfaceCrack39_jpeg_jpg.rf.e11020d52f3bc69aab2850b016572828.jpg"
+ },
+ "img0548": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     245.8,
+     4.0,
+     481.6,
+     324.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "SurfaceCrack39_jpg.rf.a0b653379ee08b8c83d57273e908b23e.jpg"
+ },
+ "img0549": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     226.3,
+     413.3,
+     338.5,
+     611.5
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "note": "скол покрытия",
+  "file": "SurfaceCrack40_jpeg_jpg.rf.2bc87efd53dd218b99816292a374f07c.jpg"
+ },
+ "img0550": {
+  "status": "excluded",
+  "reason": "грязь",
+  "boxes": [],
+  "file": "SurfaceCrack40_jpg.rf.5b845d49368ebc1cf895cdb296d4260f.jpg"
+ },
+ "img0551": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     195.0,
+     245.0,
+     310.0,
+     420.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   },
+   {
+    "cls": "crack",
+    "xyxy": [
+     175.0,
+     505.0,
+     255.0,
+     625.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack41_jpeg_jpg.rf.b213b362999169a1618eca6fde58d75e.jpg"
+ },
+ "img0552": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack41_jpg.rf.66defba2de628ec2734549c6188e3c50.jpg"
+ },
+ "img0553": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     385.0,
+     220.0,
+     515.0,
+     310.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "note": "сколы",
+  "file": "SurfaceCrack42_jpeg_jpg.rf.eb9bb9edc240b662c0f9f89730139a76.jpg"
+ },
+ "img0554": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack42_jpg.rf.38081593393d4997624e02468bcd8fdb.jpg"
+ },
+ "img0555": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     400.0,
+     250.0,
+     470.0,
+     380.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack43_jpeg_jpg.rf.38b52e9a90d88b57272ddbaf6c781367.jpg"
+ },
+ "img0556": {
+  "status": "excluded",
+  "reason": "слабые линии",
+  "boxes": [],
+  "file": "SurfaceCrack43_jpg.rf.52b8111071259349a079e5eb598e7767.jpg"
+ },
+ "img0557": {
+  "status": "excluded",
+  "reason": "кракелюр по всей поверхности",
+  "boxes": [],
+  "file": "SurfaceCrack44_jpeg_jpg.rf.4eb1804aa0e4dae9ff24b3aa8de22eba.jpg"
+ },
+ "img0558": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     320.0,
+     250.0,
+     550.0,
+     500.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack45_jpeg_jpg.rf.f2165eb0a958967b9f18887719853aca.jpg"
+ },
+ "img0559": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack48_jpg.rf.a0d260b42ca96d7cc5594a0e76027488.jpg"
+ },
+ "img0560": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     510.0,
+     30.0,
+     630.0,
+     330.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack49_jpeg_jpg.rf.a296f7f697326e57525f1aebee41d72d.jpg"
+ },
+ "img0561": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack49_jpg.rf.7e186c975a9dd019b6b2403e2ab59495.jpg"
+ },
+ "img0562": {
+  "status": "excluded",
+  "reason": "потёртости и грязь",
+  "boxes": [],
+  "file": "SurfaceCrack4_jpg.rf.ac2566a9f588142873c04bbb6cd469f1.jpg"
+ },
+ "img0563": {
+  "status": "excluded",
+  "reason": "грязь",
+  "boxes": [],
+  "file": "SurfaceCrack50_jpeg_jpg.rf.aa8c9355e216da40dc513a177c847621.jpg"
+ },
+ "img0564": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack51_jpg.rf.948388b0366c8bbd5b0fd10c10916d4f.jpg"
+ },
+ "img0565": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     270.0,
+     20.0,
+     480.0,
+     590.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack52_jpeg_jpg.rf.6cccdf65d22bb9fcac3bd37eaff6df99.jpg"
+ },
+ "img0566": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack52_jpg.rf.15acd35b67ec7627d49c897bf6d226ba.jpg"
+ },
+ "img0567": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack54_jpg.rf.7bb5176a9c88e1f8e4e223bb7a5037a9.jpg"
+ },
+ "img0568": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     230.0,
+     250.0,
+     310.0,
+     310.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack56_jpeg_jpg.rf.5fdba6a199f292a0fb3a7e556cec5494.jpg"
+ },
+ "img0569": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack57_jpeg_jpg.rf.c94351f11c5967bf486f2af6fdf0306c.jpg"
+ },
+ "img0570": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack58_jpeg_jpg.rf.3dd4e4a38f21a19881a95570ed31505c.jpg"
+ },
+ "img0571": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack58_jpeg_jpg.rf.c8900689b41940404dac5a7e1274c5e7.jpg"
+ },
+ "img0572": {
+  "status": "excluded",
+  "reason": "царапины",
+  "boxes": [],
+  "file": "SurfaceCrack58_jpg.rf.82db1ca0fa9661c81366c35a3b216af0.jpg"
+ },
+ "img0573": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack59_jpeg_jpg.rf.aa9d931abad50687673ed502b637a4c2.jpg"
+ },
+ "img0574": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     200.0,
+     250.0,
+     380.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack5_jpeg_jpg.rf.0cc5e0298c33d59394f7b6d94849991d.jpg"
+ },
+ "img0575": {
+  "status": "excluded",
+  "reason": "слабые линии",
+  "boxes": [],
+  "file": "SurfaceCrack5_jpg.rf.68fd713be818c1608d81281577e01194.jpg"
+ },
+ "img0576": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack60_jpeg_jpg.rf.91c71c590e33d579f657c22a0ce1be7d.jpg"
+ },
+ "img0577": {
+  "status": "excluded",
+  "reason": "царапины",
+  "boxes": [],
+  "file": "SurfaceCrack60_jpg.rf.3854f32513003c73a7a627f5d9ff66fb.jpg"
+ },
+ "img0578": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     10.0,
+     340.0,
+     290.0,
+     435.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack62_jpeg_jpg.rf.566c639bcbc4a435d6db6260e8b42e80.jpg"
+ },
+ "img0579": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     250.0,
+     0.0,
+     530.0,
+     490.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack62_jpg.rf.bccb59acc0ff8dbd0629eef80e94c448.jpg"
+ },
+ "img0580": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     0.0,
+     40.0,
+     620.0,
+     375.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack63_jpeg_jpg.rf.d294353abe99e50074b022b41d1df778.jpg"
+ },
+ "img0581": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     0.0,
+     75.0,
+     640.0,
+     565.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack64_jpeg_jpg.rf.aa064e1aec26437a0a9787ef81c79e91.jpg"
+ },
+ "img0582": {
+  "status": "excluded",
+  "reason": "грязь",
+  "boxes": [],
+  "file": "SurfaceCrack6_jpg.rf.514589a2ecdeeded3db36400801b12ac.jpg"
+ },
+ "img0583": {
+  "status": "excluded",
+  "reason": "вмятина, не трещина",
+  "boxes": [],
+  "file": "SurfaceCrack71_jpeg_jpg.rf.b55fba504f6167540b9cdd2a71a93266.jpg"
+ },
+ "img0584": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     0.0,
+     70.0,
+     280.0,
+     160.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack73_jpeg_jpg.rf.3ca8cf5f8225cbe8fbcee900dfe5c33c.jpg"
+ },
+ "img0585": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack8_jpeg_jpg.rf.c023af15cbcd227241bd79751efb5a6a.jpg"
+ },
+ "img0586": {
+  "status": "excluded",
+  "reason": "царапины и грязь",
+  "boxes": [],
+  "file": "SurfaceCrack8_jpg.rf.20a46afd0dad2609b06aa091f06a0159.jpg"
+ },
+ "img0587": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "crack",
+    "xyxy": [
+     400.0,
+     240.0,
+     530.0,
+     345.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "SurfaceCrack9_jpeg_jpg.rf.a02d3f92a22ac9cb984e040e6f684643.jpg"
+ },
+ "img0588": {
+  "status": "excluded",
+  "reason": "трещина не видна",
+  "boxes": [],
+  "file": "SurfaceCrack9_jpg.rf.5755c070319f265696f1b6fd3ec1150c.jpg"
+ },
+ "img0589": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "Tower-1-_jpeg.rf.21793c43d7c93605228d11dd9c28c6dd.jpg"
+ },
+ "img0590": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     1.7,
+     75.6,
+     622.1,
+     639.3
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "Which-Metals-Rust-And-Can-It-Be-Prevented_-Speciality-Metals-1-_jpeg.rf.63c6eaf9182c824a859a20c6af8c7e29.jpg"
+ },
+ "img0591": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "a6960327-075e-4caa-8256-ecef0009aac1_jpg.rf.cc9dc98bcc68287d5d549037bfc5d960.jpg"
+ },
+ "img0592": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     38.2,
+     208.7,
+     167.4,
+     457.5
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     434.0,
+     206.6,
+     574.0,
+     473.6
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     240.0,
+     260.0,
+     330.0,
+     470.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "ba8f994a8c_jpg.rf.22c38eed1d1a82000808ad2236effed9.jpg"
+ },
+ "img0593": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.8,
+     17.3,
+     336.3,
+     244.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     415.1,
+     128.1,
+     639.6,
+     359.6
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "bolts__jpeg.rf.699092ebb99d95c478d676d1b2e61141.jpg"
+ },
+ "img0594": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     160.0,
+     0.0,
+     385.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   },
+   {
+    "cls": "crack",
+    "xyxy": [
+     383.0,
+     2.6,
+     470.1,
+     634.5
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "download-11-_jpeg.rf.d1a28cf509152f5406ba747f844ae500.jpg"
+ },
+ "img0595": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     24.8,
+     86.1,
+     615.2,
+     490.2
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "download-14-_jpeg.rf.c531411fd1decf877ecf180aef5a22bd.jpg"
+ },
+ "img0596": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     302.4,
+     93.1,
+     583.6,
+     281.8
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     298.5,
+     384.1,
+     575.3,
+     572.6
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     0.0,
+     220.0,
+     640.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "download-2-_jpeg.rf.3eded8d9415fe92ed3af34db64985736.jpg"
+ },
+ "img0597": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.4,
+     2.6,
+     370.1,
+     636.4
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "download-20-_jpeg.rf.a1ddb1fecb55f861e69cd1c37785dc6a.jpg"
+ },
+ "img0598": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     72.2,
+     48.1,
+     519.0,
+     412.0
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     112.0,
+     497.6,
+     639.7,
+     640
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "download-3-_jpeg.rf.82578eba55b0c4761c24f6b95895f1b1.jpg"
+ },
+ "img0599": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     127.0,
+     255.1,
+     407.2,
+     521.2
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "download-4-_jpeg.rf.e8f9b947878adc48c15f8004bae63a8d.jpg"
+ },
+ "img0600": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     214.5,
+     3.4,
+     549.2,
+     589.3
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "download-8-_jpeg.rf.9284e929137f38dfcb8ecb827a12cffa.jpg"
+ },
+ "img0601": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     219.6,
+     3.3,
+     401.7,
+     525.9
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "download-9-_jpeg.rf.d85189ac53a3721a22185e48ecfc07c4.jpg"
+ },
+ "img0602": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     119.8,
+     76.8,
+     490.5,
+     502.5
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     300.0,
+     510.0,
+     400.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "download_jpeg.rf.1f141752bfac463989205773f01fa3ca.jpg"
+ },
+ "img0603": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     177.6,
+     0.7,
+     472.3,
+     481.3
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "f22a4820aa_jpg.rf.caf3212f05d2cb0ed9311a479a4f02c8.jpg"
+ },
+ "img0604": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     55.0,
+     640.0,
+     190.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     225.0,
+     85.0,
+     340.0,
+     640.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "images-1-_jpeg.rf.fee95712bb86146b8d154dbfb33bd6b5.jpg"
+ },
+ "img0605": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     60.0,
+     640.0,
+     600.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "images-10-_jpeg.rf.4672148d9dd8ff35cc1aab1d19a7f719.jpg"
+ },
+ "img0606": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     0.0,
+     640.0,
+     640.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "images-12-_jpeg.rf.7fcae488099efa064b5c905514024e5e.jpg"
+ },
+ "img0607": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     257.9,
+     130.1,
+     498.1,
+     605.1
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     480.0,
+     260.0,
+     580.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   }
+  ],
+  "file": "images-14-_jpeg.rf.3a14c28de47052e172ba1d03025b7fb3.jpg"
+ },
+ "img0608": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.9,
+     2.0,
+     579.2,
+     585.6
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "images-16-_jpeg.rf.108626a3f992cff0b4e69c2a2e19e230.jpg"
+ },
+ "img0609": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     0.0,
+     640.0,
+     640.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "images-17-_jpeg.rf.71aeb93a1bab45a59483a9cdc48e3b96.jpg"
+ },
+ "img0610": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     3.5,
+     187.7,
+     636.1,
+     635.8
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "images-19-_jpeg.rf.4cd679b5c5a8d1114b5ce11487af79cf.jpg"
+ },
+ "img0611": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     83.4,
+     3.3,
+     184.8,
+     636.2
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     370.0,
+     90.0,
+     510.0,
+     640.0
+    ],
+    "severity": "medium",
+    "origin": "manual"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     560.0,
+     160.0,
+     610.0,
+     560.0
+    ],
+    "severity": "low",
+    "origin": "manual"
+   }
+  ],
+  "file": "images-23-_jpeg.rf.48976a6bd8076a3fd23a74800a6a0aa0.jpg"
+ },
+ "img0612": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     126.0,
+     23.3,
+     637.1,
+     629.7
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "images-25-_jpeg.rf.721743395ce71d25cdab30ff8afc67a6.jpg"
+ },
+ "img0613": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     15.0,
+     80.0,
+     340.0,
+     625.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "images-28-_jpeg.rf.b3b4439e478140fb3cb93b7934e71c90.jpg"
+ },
+ "img0614": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     2.3,
+     196.4,
+     595.3,
+     514.8
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "images-29-_jpeg.rf.e34e3ec47ba304fafbea8463bedf7b1e.jpg"
+ },
+ "img0615": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     16.7,
+     237.6,
+     622.5,
+     434.8
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "images-33-_jpeg.rf.be8a38c27fc93fcc7bcded6684714bbb.jpg"
+ },
+ "img0616": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     32.8,
+     4.3,
+     551.7,
+     636.7
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "images-35-_jpeg.rf.afea52b9181d0258cd78d1f8b47d45ea.jpg"
+ },
+ "img0617": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     257.9,
+     89.4,
+     562.4,
+     591.9
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   }
+  ],
+  "file": "images-6-_jpeg.rf.3667a90adda852e2005f7e6584c3f0d2.jpg"
+ },
+ "img0618": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     162.3,
+     1.8,
+     637.3,
+     589.4
+    ],
+    "severity": "high",
+    "origin": "proposal"
+   }
+  ],
+  "file": "images-7-_jpeg.rf.4274c9a90c989899d020e983d85a194e.jpg"
+ },
+ "img0619": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     0.0,
+     0.0,
+     640.0,
+     640.0
+    ],
+    "severity": "high",
+    "origin": "manual"
+   }
+  ],
+  "file": "images-9-_jpeg.rf.dd1609e330d23fb2166b8394d78ab8ab.jpg"
+ },
+ "img0620": {
+  "status": "labeled",
+  "boxes": [
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     51.6,
+     177.8,
+     359.0,
+     451.2
+    ],
+    "severity": "medium",
+    "origin": "proposal"
+   },
+   {
+    "cls": "corrosion",
+    "xyxy": [
+     324.9,
+     94.3,
+     537.9,
+     304.6
+    ],
+    "severity": "low",
+    "origin": "proposal"
+   }
+  ],
+  "file": "rusted-screws-by-Martin-Vorel-MartinVorel_com-_-500px_jpeg.rf.872f87301f88220589676adb4de37db0.jpg"
+ },
+ "img0621": {
+  "status": "labeled",
+  "boxes": [],
+  "file": "tower_jpeg.rf.2a9bad8e3ba4d1e891278a8ff3116c09.jpg"
+ }
+}
